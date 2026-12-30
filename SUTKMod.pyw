@@ -2947,15 +2947,99 @@ def city_rows(d):
         inf = a.get('info') or {}
         fid = str(inf.get('faction'))
         cap = str(((facs.get(fid) or {}).get('info') or {}).get('capitalId') or '')
+        buildings = [u for u in a.get('areaUnitList') or [] if isinstance(u, dict)]
+        buildings = [u for u in buildings if u.get('unitType') not in (None, '', 'None', 'Unknown')]
         out.append(dict(
             key=key, cn=_city_cn(key), fid=fid,
             label=_faction_label(d, fid),
             level=inf.get('level') or 0,
             pop=int(inf.get('population') or 0),
+            money=a.get('money'), food=a.get('food'),
+            wall=a.get('hP'), wallMax=a.get('hPMax'),
+            buildings=[dict(kind=u['unitType'], damaged=bool(u.get('bDamaged')),
+                            status=(u.get('buildInfo') or {}).get('status')) for u in buildings],
             prefect=str(inf.get('prefectId') or 'None'),
             capital=(cap.lower() == key.lower() and cap != ''),
         ))
     return out
+
+
+def support_player_cities(d, keys, action):
+    """在内存中应用城防维修或势力优先供粮设置。"""
+    fid = _player_fid(d)
+    fk = _faction_key(d, fid) if fid is not None else None
+    if fk is None:
+        raise ValueError('找不到玩家势力')
+    fac = d['factions'][fk]
+    cities = d.get('architectures') or {}
+    rows = []
+    for key in keys:
+        city = cities.get(key)
+        row = dict(key=key, name=_city_cn(key) or key, changed=False, reason='')
+        rows.append(row)
+        if not city or str((city.get('info') or {}).get('faction')).lower() != str(fid).lower():
+            row['reason'] = '目标不属于玩家势力或已不存在'
+        elif action == 'repair':
+            hp, cap = city.get('hP'), city.get('hPMax')
+            row.update(before=hp, after=hp)
+            if type(hp) is not int or type(cap) is not int or cap <= 0 or hp < 0:
+                row['reason'] = '城防数据无效'
+            elif hp >= cap:
+                row['reason'] = '城防已满'
+            else:
+                city['hP'] = cap
+                row.update(after=cap, changed=True)
+        else:
+            old = str(fac.get('priorityFoodArch') or 'None')
+            target = _city_arch_id(key, d)
+            before = '无' if old.lower() == 'none' else (_city_cn(old) or old)
+            row.update(before=before, after=row['name'])
+            if old.lower() == target.lower():
+                row['reason'] = '已是优先供粮城'
+            else:
+                fac['priorityFoodArch'] = target
+                row['changed'] = True
+    return rows
+
+
+def player_dispatch_rows(d, fid):
+    """从现有任务与任职引用判断武将是否可调任。"""
+    busy = _collect_troop_general_tokens(d)
+    staff = set()
+    for a in (d.get('architectures') or {}).values():
+        staff.add(str((a.get('info') or {}).get('prefectId') or '').lower())
+        for u in [a.get('prefecturalUnit') or {}, *(a.get('areaUnitList') or [])]:
+            if isinstance(u, dict):
+                staff.add(str(u.get('staffId') or '').lower())
+    for b in (d.get('buildings') or {}).values():
+        staff.add(str(b.get('workerId') or '').lower())
+    king = _player_king_person_key(d, fid)
+    rows = []
+    for total, pid, bi in _own_generals(d, fid):
+        per = d['personages'][pid]
+        info = per.get('info') or {}
+        official = str(info.get('official') or 'None')
+        tokens = {pid.lower(), _general_troop_token(pid).lower(), str(per.get('iD') or pid).lower()}
+        in_troop = bool(tokens & busy)
+        state = per.get('state')
+        city_key = str(info.get('architecture') or '')
+        has_city = any(_arch_matches_city(city_key, key) for key in (d.get('architectures') or {}))
+        reason = ''
+        if pid == king:
+            reason = '君主'
+        elif in_troop or state == 'InTroop':
+            reason = '已在部队中'
+        elif tokens & staff or official.lower() not in ('none', '0', ''):
+            reason = '有官职或正在城内任职'
+        elif state != 'Idle':
+            reason = '武将状态：' + str(state or '未知')
+        elif not has_city:
+            reason = '所在城市未知'
+        rows.append(dict(pid=pid, name=_general_display_name(d, pid), cityKey=city_key,
+                         city=_city_cn(city_key) or city_key or '未知', official=official,
+                         stats={k: bi.get(k) for k in STAT_KEYS}, total=total,
+                         inTroop=in_troop or state == 'InTroop', reason=reason))
+    return rows
 
 
 def print_cities(d, title=''):
@@ -4070,15 +4154,23 @@ def _faction_key(d, fid):
     return None
 
 
-def _max_troop_id(d):
-    m = 0
+def _allocate_faction_troop_id(d, fac):
+    # 原档高位是势力 shortId，低 24 位是该势力最后发出的序号。
+    short_id = int(fac['shortId'])
+    sequence_mask = (1 << 24) - 1
+    sequence = int(fac.get('genTroopId') or 0)
     for f in (d.get('factions') or {}).values():
-        for t in (f.get('troops') or {}).values():
+        troops = f.get('troops') or {}
+        for t in troops.values() if isinstance(troops, dict) else troops:
             try:
-                m = max(m, int(t.get('troopId') or 0))
-            except Exception:
-                pass
-    return m
+                tid = int(t['troopId'])
+            except (KeyError, TypeError, ValueError):
+                continue
+            if tid >> 24 == short_id:
+                sequence = max(sequence, tid & sequence_mask)
+    if sequence >= sequence_mask:
+        raise ValueError('该势力的部队编号已用完')
+    return (short_id << 24) | (sequence + 1)
 
 
 def _collect_troop_general_tokens(d, fid=None):
@@ -4587,8 +4679,7 @@ def _general_display_name(d, token):
     return cn or _person_id_camel(real)
 
 
-def list_player_teams(d, fid=None):
-    """读档内玩家「三人编队」列表：每条 troops = 主将 + 2 副将。"""
+def _player_troops(d, fid=None):
     if fid is None:
         fid = _player_fid(d)
     if fid is None:
@@ -4596,10 +4687,14 @@ def list_player_teams(d, fid=None):
     fk = _faction_key(d, fid)
     if fk is None:
         return []
+    troops = d['factions'][fk].get('troops') or {}
+    return [t for t in (troops.values() if isinstance(troops, dict) else troops) if isinstance(t, dict)]
+
+
+def list_player_teams(d, fid=None):
+    """读档内玩家「三人编队」列表：每条 troops = 主将 + 2 副将。"""
     rows = []
-    for t in (d['factions'][fk].get('troops') or {}).values():
-        if not isinstance(t, dict):
-            continue
+    for t in _player_troops(d, fid):
         gens = []
         gens_cn = []
         for g in ('generalId1', 'generalId2', 'generalId3'):
@@ -4620,8 +4715,48 @@ def list_player_teams(d, fid=None):
             'generals': gens,
             'generals_cn': gens_cn,
             'label': '%s / %s / %s' % tuple(gens_cn),
+            'staffing': t.get('staffing'),
+            'healthyNum': t.get('healthyNum'),
+            'injuriedNum': t.get('injuriedNum', 0),
+            'destroyed': bool(t.get('bDestroyed')),
         })
     rows.sort(key=lambda r: (r.get('gameTeamId') or 0, r.get('troopId') or 0))
+    return rows
+
+
+def refill_player_troops(d, troop_ids):
+    """按存档内原编制补员，只更新选中部队的现役和伤兵数。"""
+    troops = {str(t.get('troopId')): t for t in _player_troops(d)}
+    rows = []
+    for tid in troop_ids:
+        troop = troops.get(tid)
+        row = {'troopId': int(tid), 'canRefill': False, 'reason': '己方存档部队中已找不到该队'}
+        rows.append(row)
+        if troop is None:
+            continue
+
+        cap = troop.get('staffing')
+        healthy = troop.get('healthyNum')
+        injured = troop.get('injuriedNum', 0)
+        row.update(
+            name=_general_display_name(d, troop.get('generalId1')),
+            troopKindId=str(troop.get('troopKindId') or ''),
+            staffing=cap, healthyNum=healthy, injuriedNum=injured,
+            afterHealthyNum=healthy, afterInjuriedNum=injured,
+        )
+        if troop.get('bDestroyed'):
+            row['reason'] = '部队已销毁'
+        elif type(cap) is not int or cap <= 0:
+            row['reason'] = '存档内没有有效的原编制上限'
+        elif any(type(n) is not int or n < 0 for n in (healthy, injured)):
+            row['reason'] = '存档内的兵力或伤兵数无效'
+        elif healthy > cap:
+            row['reason'] = '现役兵力已超过原编制，跳过以免减员'
+        elif healthy == cap and injured == 0:
+            row['reason'] = '已满编且无伤兵'
+        else:
+            troop.update(healthyNum=cap, injuriedNum=0)
+            row.update(canRefill=True, reason='', afterHealthyNum=cap, afterInjuriedNum=0)
     return rows
 
 
@@ -4659,8 +4794,7 @@ def _create_one_troop_at_city(d, city_key, preset, fid, slot_index, busy_g, pos_
     work['generals'] = _resolve_preset_general_ids(
         d, fid, work, preset_index=preset_index, skip_pids=skip)
     t = _pick_troop_template(d, fid, kind)
-    next_tid = _max_troop_id(d) + 1
-    # 上面 max 在循环外应递增 — 调用方传 busy 并每次 +1 tid
+    next_tid = _allocate_faction_troop_id(d, fac)
     t['troopId'] = next_tid
     t['factionId'] = str(fac.get('iD') or fid)
     t['troopKindId'] = kind
@@ -4677,16 +4811,27 @@ def _create_one_troop_at_city(d, city_key, preset, fid, slot_index, busy_g, pos_
     t['injuriedNum'] = 0
     t['bDestroyed'] = False
     t['pos'] = _resolve_city_deploy_pos(d, city_key, slot_index, pos_index)
-    t['state'] = 'TroopAction'
+    t.update(
+        state='Alert', troopAction='None', transferActions=[],
+        bInBack=False, bGuard=False, bInBuild=False, bSticking=False,
+        bLegionCtrl=False, bPlayerCtrlAction=False, bEscaping=False,
+        bBattleAttack=False, bBattleDefense=False, bLastSieged=False,
+        bLastTickMove=False, bTickAttack=False, bTickMeleeAttack=False,
+        bTickTakeAttack=False, bTickMoving=False, bTickTakeDamage=False,
+        lastAttackTroopId=0, chaoFengTroopId=0, lastBattleTick=-1,
+        lastAttackPos={'x': 0, 'y': 0}, buffCtrl={'timedBuffs': []},
+    )
     ai = t.setdefault('troopAI', {})
     if not isinstance(ai, dict):
         ai = {}
         t['troopAI'] = ai
     ai['belongArchitectureId'] = arch_id
-    ai.setdefault('aIState', 'None')
+    ai.update(aIState='None', nextArchitectureId='None',
+              endArchitectureId='None', attackArchitectureId='None')
 
     slots = ('generalId1', 'generalId2', 'generalId3')
-    gen_names = []
+    members = []
+    member_tokens = set()
     for si, slot in enumerate(slots):
         tok = (work.get('generals') or [None, None, None])[si]
         if tok in (None, 'None', 'none', ''):
@@ -4694,83 +4839,60 @@ def _create_one_troop_at_city(d, city_key, preset, fid, slot_index, busy_g, pos_
             continue
         real, per = _resolve_person_for_troop(d, tok, fid)
         show = _general_troop_token(real)
+        name = _general_display_name(d, show)
         if show.lower() in busy_g:
-            raise ValueError('武将 %s 已在其他部队中' % tok)
+            raise ValueError('武将 %s 已在其他部队中' % name)
+        if show.lower() in member_tokens:
+            raise ValueError('武将 %s 在同一预设中重复' % name)
         if str(per.get('state') or 'Idle') not in ('Idle',):
-            raise ValueError('武将 %s 状态为 %s，无法编入新队' % (tok, per.get('state')))
+            raise ValueError('武将 %s 状态为 %s，无法编入新队' % (name, per.get('state')))
         t[slot] = show
-        busy_g.add(show.lower())
+        member_tokens.add(show.lower())
+        members.append((per, show, name))
+
+    if len(members) != 3:
+        raise ValueError('预设须匹配三名武将')
+
+    # 三个位置都验证完成后才占用武将，跳过的预设不影响后续编队。
+    for per, _, _ in members:
         per['state'] = 'InTroop'
-        gen_names.append(_general_display_name(d, show))
-
+    busy_g.update(member_tokens)
     troops[str(next_tid)] = t
+    fac['genTroopId'] = next_tid & ((1 << 24) - 1)
     _append_troop_to_game_team(d, gt, next_tid)
-    cn = _city_cn(city_key) or city_key
-    gcn = (_general_display_name(d, t.get('generalId2')),
-           _general_display_name(d, t.get('generalId3')))
-    line = '  %s @ %s · %s  主:%s  副:%s / %s' % (
-        kind, cn, work.get('name') or kind,
-        gen_names[0] if gen_names else '—', gcn[0], gcn[1],
-    )
-    return next_tid, line, work.get('generals') or []
-
-
-def create_team_preset_at_city(d, city_key, preset, fid=None, team_id=None):
-    """
-    在 city_key 按一条预设创建一支三人部队（一条 troops）。
-    preset: normalize 后的 { troopKindId, generals[3], ... }
-    team_id: 可选游戏 teamInfos 编组号；0/None 表示不写入编组（散队）。
-    """
-    if fid is None:
-        fid = _player_fid(d)
-    if fid is None:
-        raise ValueError('找不到玩家势力')
-    fk = _faction_key(d, fid)
-    if fk is None:
-        raise ValueError('找不到玩家势力')
-    arch = d.get('architectures') or {}
-    a = arch.get(city_key)
-    if not a:
-        raise ValueError('城市不存在: ' + city_key)
-    if str((a.get('info') or {}).get('faction')).lower() != str(fid).lower():
-        raise ValueError('该城不属于玩家')
-
-    fac = d['factions'][fk]
-    troops = fac.setdefault('troops', {})
-    if not isinstance(troops, dict):
-        troops = {str(t.get('troopId')): t for t in troops if isinstance(t, dict)}
-        fac['troops'] = troops
-
-    busy_g = _collect_troop_general_tokens(d, fid)
-    pos_index = _build_architecture_pos_index(d)
-    arch_id = _city_arch_id(city_key, d)
-    if team_id in (None, '', 'none'):
-        team_id = preset.get('gameTeamId', 0)
-    gt = 0 if team_id in (None, '', 'none') else team_id
-    kind = str(preset.get('troopKindId') or '')
-    skip, label, cap = _troop_kind_quota_exceeded(d, fid, kind, {})
-    if skip:
-        raise ValueError(
-            '兵种「%s」(%s) 在本势力最多 %d 支，档内已满或已达上限'
-            % (label, kind, cap))
-    tid, line, pids = _create_one_troop_at_city(
-        d, city_key, preset, fid, 0, busy_g, pos_index, arch_id, troops, fac, gt,
-        preset_index=0)
-    return gt, 1, [line]
+    return {
+        'troopId': next_tid,
+        'gameTeamId': gt,
+        'troopKindId': kind,
+        'staffing': cap,
+        'generals': [show for _, show, _ in members],
+        'generals_cn': [name for _, _, name in members],
+    }, work['generals']
 
 
 def deploy_team_presets_at_city(d, city_key, presets, fid=None, game_team_id=None):
-    """在同一城市连续创建多支「三人编队」。"""
+    """在内存中的存档执行批量编队，用相同规则生成预检和创建结果。"""
     if not presets:
         raise ValueError('没有选中任何预设')
     if fid is None:
         fid = _player_fid(d)
     fk = _faction_key(d, fid)
     arch = (d.get('architectures') or {}).get(city_key)
-    if not arch:
-        raise ValueError('城市不存在: ' + city_key)
-    if str((arch.get('info') or {}).get('faction')).lower() != str(fid).lower():
-        raise ValueError('该城不属于玩家')
+    rows = [{
+        'presetId': str(p.get('id') or ''),
+        'presetName': str(p.get('name') or p.get('id') or ''),
+        'troopKindId': str(p.get('troopKindId') or ''),
+    } for p in presets]
+    reason = ''
+    if fk is None:
+        reason = '找不到玩家势力'
+    elif not arch:
+        reason = '城市不存在：' + city_key
+    elif str((arch.get('info') or {}).get('faction')).lower() != str(fid).lower():
+        reason = '该城不属于玩家'
+    if reason:
+        return [dict(row, canCreate=False, reason=reason) for row in rows]
+
     fac = d['factions'][fk]
     troops = fac.setdefault('troops', {})
     if not isinstance(troops, dict):
@@ -4779,39 +4901,27 @@ def deploy_team_presets_at_city(d, city_key, presets, fid=None, game_team_id=Non
     busy_g = _collect_troop_general_tokens(d, fid)
     pos_index = _build_architecture_pos_index(d)
     arch_id = _city_arch_id(city_key, d)
-    gt = game_team_id
-    lines = []
     assigned = set()
-    batch_kind_pending = {}
     created = 0
-    skipped = 0
-    for i, preset in enumerate(presets):
-        kind = str(preset.get('troopKindId') or '')
-        skip, label, cap = _troop_kind_quota_exceeded(d, fid, kind, batch_kind_pending)
+    for i, (preset, row) in enumerate(zip(presets, rows)):
+        skip, label, cap = _troop_kind_quota_exceeded(d, fid, row['troopKindId'])
         if skip:
-            skipped += 1
-            lines.append(
-                '  跳过「%s」：兵种 %s 本势力最多 %d 支（档内已有或本批已满）'
-                % (preset.get('name') or preset.get('id'), label, cap))
+            row.update(canCreate=False, reason='兵种「%s」最多 %d 支（含本次先创建的部队）' % (label, cap))
             continue
-        base = _troop_kind_base(kind)
-        if cap < _TROOP_KIND_DEFAULT_MAX:
-            batch_kind_pending[base] = batch_kind_pending.get(base, 0) + 1
-        before = _max_troop_id(d)
-        pg = gt if gt not in (None, '', 0) else preset.get('gameTeamId', 0)
-        _tid, line, pids = _create_one_troop_at_city(
-            d, city_key, preset, fid, i, busy_g, pos_index, arch_id, troops, fac, pg,
-            preset_index=i, assigned_pids=assigned)
-        if _max_troop_id(d) <= before:
-            raise ValueError('创建部队失败')
+        team_id = game_team_id
+        if team_id in (None, '', 0, 'none'):
+            team_id = preset.get('gameTeamId', 0)
+        try:
+            detail, pids = _create_one_troop_at_city(
+                d, city_key, preset, fid, created, busy_g, pos_index, arch_id, troops, fac, team_id,
+                preset_index=i, assigned_pids=assigned)
+        except ValueError as exc:
+            row.update(canCreate=False, reason=str(exc))
+            continue
+        row.update(detail, canCreate=True, reason='')
+        assigned.update(pids)
         created += 1
-        for p in pids:
-            if p:
-                assigned.add(p)
-        lines.append(line)
-    if skipped:
-        lines.insert(0, '兵种创建上限跳过 %d 支（见 desktop/data/troop_kind_team_limits.json）' % skipped)
-    return gt or 0, created, lines
+    return rows
 
 
 def _city_arch_id(city_key, d):

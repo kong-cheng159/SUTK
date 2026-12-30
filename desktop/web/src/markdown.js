@@ -7,6 +7,7 @@ function esc(s) {
 function mdInline(text) {
   let s = esc(text)
   s = s.replace(/`([^`]+)`/g, '<code>$1</code>')
+  s = s.replace(/\[([^\]\n]+)\]\(\.\/[^)]+\.md\)/g, '$1')
   s = s.replace(/\*\*([^*]+)\*\*/g, '<strong>$1</strong>')
   return s
 }
@@ -49,6 +50,7 @@ function mdTable(rows) {
 export function renderMarkdown(src) {
   const lines = String(src || '').replace(/\r\n/g, '\n').split('\n')
   let html = ''
+  const sections = []
   let i = 0
   while (i < lines.length) {
     const line = lines[i]
@@ -77,7 +79,14 @@ export function renderMarkdown(src) {
     }
     const heading = /^(#{1,4})\s+(.*)$/.exec(line)
     if (heading) {
-      html += `<h${heading[1].length}>${mdInline(heading[2])}</h${heading[1].length}>`
+      const level = heading[1].length + 1
+      let attrs = ''
+      if (level === 3) {
+        const id = `guide-section-${sections.length + 1}`
+        sections.push({ id, label: heading[2].replace(/\*\*|`/g, '') })
+        attrs = ` id="${id}" tabindex="-1"`
+      }
+      html += `<h${level}${attrs}>${mdInline(heading[2])}</h${level}>`
       i++
       continue
     }
@@ -104,5 +113,5 @@ export function renderMarkdown(src) {
     while (i < lines.length && lines[i].trim() && !mdBlockStart(lines[i])) buf.push(lines[i++])
     html += `<p>${buf.map(mdInline).join('<br>')}</p>`
   }
-  return html
+  return { html, sections }
 }

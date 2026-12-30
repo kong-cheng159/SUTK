@@ -9,6 +9,7 @@ import importlib.util
 import json
 import mimetypes
 import os
+import re
 import sys
 import threading
 import time
@@ -40,6 +41,7 @@ APP_ID = 'sutk-desktop'
 API_VERSION = 2
 
 sys.path.insert(0, PROJ)
+from desktop.mod_manager import ModLibrary
 
 
 def _load(name, filename):
@@ -1430,8 +1432,141 @@ def api_teams_list(body):
     return {'teams': teams, 'name': os.path.basename(path)}
 
 
-def api_teams_deploy(body):
-    path, sav, data = _open_save(body.get('name'))
+def _save_revision(path):
+    st = os.stat(path)
+    return [st.st_size, st.st_mtime_ns, st.st_ino]
+
+
+def _mod_library():
+    return ModLibrary(M.APP_DIR, os.path.join(HERE, 'tools', 'repak.exe'))
+
+
+def api_mods(body):
+    return _mod_library().status(body.get('game_path'))
+
+
+def api_mods_import(body):
+    _mod_library().import_package(body.get('source'), body.get('version'))
+    return {}
+
+
+def api_mods_toggle(body):
+    if M.game_running():
+        raise ValueError('请完全退出游戏后再启用或停用 Mod')
+    return _mod_library().toggle(body)
+
+
+def api_city_support(body, preview_only=False):
+    action = body.get('action')
+    keys = body.get('keys')
+    if action not in ('repair', 'priority') or not isinstance(keys, list) or not keys:
+        raise ValueError('请选择城市和支援操作')
+    keys = list(dict.fromkeys(map(str, keys)))
+    if action == 'priority' and len(keys) != 1:
+        raise ValueError('每个势力只能选一座优先供粮城市')
+    path = _save_path(body.get('name'))
+    revision = _save_revision(path)
+    sav, data = M._load_save_json(path)
+    rows = M.support_player_cities(data, keys, action)
+    summary = dict(name=os.path.basename(path), action=action, revision=revision, rows=rows)
+    if _save_revision(path) != revision:
+        raise ValueError('存档已变化，请重新预览')
+    if preview_only:
+        return {'preview': summary}
+    if body.get('preview') != summary:
+        return {'stale': True, 'preview': summary}
+    changed = [row for row in rows if row['changed']]
+    if changed:
+        M._write_save_json(path, sav, data)
+    title = '修城墙' if action == 'repair' else '设置优先供粮'
+    return {**summary, 'updated': changed, 'lines': [
+        '「%s」%s：实际更新 %d 座城市' % (summary['name'], title, len(changed)),
+        *['  %s：%s → %s' % (row['name'], row['before'], row['after']) for row in changed],
+    ]}
+
+
+def api_general_dispatch(body):
+    path, _sav, data = _open_save(body.get('name'))
+    fid = M._player_fid(data)
+    if fid is None:
+        raise ValueError('找不到玩家势力')
+    people = M.player_dispatch_rows(data, fid)
+    cities = [dict(key=key, name=M._city_cn(key) or key) for key, city in data['architectures'].items()
+              if str((city.get('info') or {}).get('faction')).lower() == str(fid).lower()]
+    for row in people:
+        row['officialCn'] = _official_cn(row['official']) or (
+            '无' if row['official'].lower() in ('none', '0', '') else row['official'])
+    target = body.get('city_key')
+    if target is None:
+        return dict(name=os.path.basename(path), generals=people, cities=cities)
+    city = next((row for row in cities if row['key'] == target), None)
+    if city is None:
+        raise ValueError('目标城市必须属于玩家势力')
+    ids = body.get('pids')
+    if not isinstance(ids, list) or not ids:
+        raise ValueError('请勾选要预览的武将')
+    by_pid = {row['pid']: row for row in people}
+    rows = []
+    for pid in dict.fromkeys(map(str, ids)):
+        row = by_pid.get(pid)
+        reason = '武将已离开玩家势力或不存在'
+        if row:
+            reason = row['reason'] or ('已在目标城市' if M._arch_matches_city(row['cityKey'], target) else '')
+        rows.append({**(row or dict(pid=pid, name=pid, city='未知')), 'reason': reason, 'canMove': not reason})
+    return dict(name=os.path.basename(path), target=city['name'], rows=rows)
+
+
+def _prepare_teams_refill(body):
+    ids = body.get('troop_ids')
+    if not isinstance(ids, list) or not ids:
+        raise ValueError('请勾选要补员的部队')
+    ids = list(dict.fromkeys(map(str, ids)))
+    if any(not re.fullmatch(r'[1-9][0-9]{0,9}', tid) for tid in ids):
+        raise ValueError('部队编号不合法')
+    path = _save_path(body.get('name'))
+    revision = _save_revision(path)
+    sav, data = M._load_save_json(path)
+    rows = M.refill_player_troops(data, ids)
+    for row in rows:
+        kind = row.get('troopKindId')
+        if kind:
+            row['troopKindCn'] = _troop_kind_cn(kind) or kind
+    if _save_revision(path) != revision:
+        raise ValueError('存档在读取期间发生变化，请重新预览。')
+    return path, sav, data, {'name': os.path.basename(path), 'revision': revision, 'rows': rows}
+
+
+def api_teams_refill_preview(body):
+    return {'preview': _prepare_teams_refill(body)[3]}
+
+
+def api_teams_refill(body):
+    if not isinstance(body.get('preview'), dict):
+        raise ValueError('请先预览补员结果')
+    path, sav, data, summary = _prepare_teams_refill(body)
+    if summary != body['preview']:
+        return {'stale': True, 'preview': summary, 'updated': []}
+    updated = [row for row in summary['rows'] if row['canRefill']]
+    if updated:
+        if _save_revision(path) != summary['revision']:
+            raise ValueError('存档在写入前发生变化，请重新预览。')
+        M._write_save_json(path, sav, data)
+    lines = ['已向「%s」写入 %d 支部队的补员结果' % (summary['name'], len(updated))
+             if updated else '没有需要补员的部队，存档未写入']
+    for row in summary['rows']:
+        if row['canRefill']:
+            lines.append('  #%s %s：兵力 %d → %d，伤兵 %d → %d' % (
+                row['troopId'], row['name'], row['healthyNum'], row['afterHealthyNum'],
+                row['injuriedNum'], row['afterInjuriedNum']))
+        else:
+            lines.append('  跳过 #%s：%s' % (row['troopId'], row['reason']))
+    return {**summary, 'updated': updated, 'lines': lines}
+
+
+def _prepare_team_deployment(body):
+    path = _save_path(body.get('name'))
+    revision = _save_revision(path)
+    sav, data = M._load_save_json(path)
     city_key = str(body.get('city_key') or body.get('city') or '').strip()
     if not city_key:
         raise ValueError('请指定 city_key（目标城市）')
@@ -1446,35 +1581,67 @@ def api_teams_deploy(body):
     if not ids:
         raise ValueError('请勾选或指定 preset_id / preset_ids')
     chosen = []
-    for pid in ids:
+    for pid in dict.fromkeys(map(str, ids)):
         p = by_id.get(str(pid))
         if p is None:
             raise ValueError('找不到预设: ' + str(pid))
         chosen.append(p)
-    game_team_id = body.get('team_id') or body.get('game_team_id')
-    lines = []
+    rows = M.deploy_team_presets_at_city(
+        data, city_key, chosen, game_team_id=body.get('team_id') or body.get('game_team_id'))
+    for row in rows:
+        row['troopKindCn'] = _troop_kind_cn(row['troopKindId']) or row['troopKindId']
+    if _save_revision(path) != revision:
+        raise ValueError('预检期间存档发生变化，请重新预检。')
+    summary = {
+        'name': os.path.basename(path),
+        'city_key': city_key,
+        'city': M._city_cn(city_key) or city_key,
+        'revision': revision,
+        'rows': rows,
+    }
+    return path, sav, data, summary
+
+
+def api_teams_deploy_preview(body):
+    return {'preview': _prepare_team_deployment(body)[3]}
+
+
+def api_teams_deploy(body):
     with Capture() as cap:
-        if len(chosen) == 1:
-            gt, n, part = M.create_team_preset_at_city(
-                data, city_key, chosen[0], team_id=game_team_id)
-        else:
-            gt, n, part = M.deploy_team_presets_at_city(
-                data, city_key, chosen, game_team_id=game_team_id)
-        if n:
+        path, sav, data, summary = _prepare_team_deployment(body)
+        expected = body.get('preview')
+        if expected is not None and expected != summary:
+            return {'preview': summary, 'stale': True, 'troops': 0, 'created': []}
+        created = [row for row in summary['rows'] if row['canCreate']]
+        problems = M.check_map(data) if created else []
+        if created:
+            if _save_revision(path) != summary['revision']:
+                raise ValueError('写入前存档发生变化，请重新预检。')
             M._write_save_json(path, sav, data)
-        problems = M.check_map(data)
-    lines.extend(cap.lines)
-    lines.append('已在 %s 创建 %d 支三人编队（%d 个预设）'
-                 % (city_key, n, len(chosen)))
-    lines.extend(part)
+    lines = list(cap.lines)
+    save_name = summary['name']
+    n = len(created)
+    if n:
+        lines.append('已在 %s 创建 %d 支三人编队（%d 个预设），写入 %s'
+                     % (summary['city'], n, len(summary['rows']), save_name))
+    else:
+        lines.append('没有创建部队，存档未写入：' + save_name)
+    for row in summary['rows']:
+        if row['canCreate']:
+            lines.append('  %s · #%s · %s · %s' % (
+                row['presetName'], row['troopId'], row['troopKindCn'], ' / '.join(row['generals_cn'])))
+        else:
+            lines.append('  跳过「%s」：%s' % (row['presetName'], row['reason']))
     if problems:
         lines.append('一致性问题 %d 项' % len(problems))
         lines.extend(problems[:8])
-    else:
+    elif n:
         lines.append('一致性自检通过')
     if M.game_running() and n:
-        lines.append('游戏正在运行：请回主菜单重新读档后生效。')
-    return {'lines': lines, 'team_id': gt, 'troops': n, 'problems': problems}
+        lines.append('游戏正在运行：请直接回主菜单，期间不要保存，然后重新加载「%s」。'
+                     % save_name)
+    return {**summary, 'lines': lines, 'team_id': body.get('team_id') or body.get('game_team_id') or 0,
+            'troops': n, 'created': created, 'problems': problems}
 
 
 def api_transfer(body):
@@ -1935,6 +2102,16 @@ ROUTES = {
     '/api/team-presets/reset-builtin': ('POST', lambda b: api_team_presets_reset_builtin(b)),
     '/api/team-presets/apply-grouping': ('POST', lambda b: api_team_presets_apply_grouping(b)),
     '/api/teams': ('GET', lambda b: api_teams_list(b)),
+    '/api/teams/refill/preview': ('POST', api_teams_refill_preview),
+    '/api/teams/refill': ('POST', api_teams_refill),
+    '/api/teams/deploy/preview': ('POST', api_teams_deploy_preview),
+    '/api/cities/support/preview': ('POST', lambda b: api_city_support(b, preview_only=True)),
+    '/api/cities/support': ('POST', api_city_support),
+    '/api/generals/dispatch': ('GET', api_general_dispatch),
+    '/api/generals/dispatch/preview': ('POST', api_general_dispatch),
+    '/api/mods': ('GET', api_mods),
+    '/api/mods/import': ('POST', api_mods_import),
+    '/api/mods/toggle': ('POST', api_mods_toggle),
     '/api/teams/deploy': ('POST', api_teams_deploy),
     '/api/health': ('GET', lambda b: api_health(b.get('name'))),
     '/api/repair': ('POST', api_repair),

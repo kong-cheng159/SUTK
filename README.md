@@ -1,6 +1,6 @@
 # SUTK 修改器（便携版）
 
-针对 **Seres Universalis: Three Kingdoms（Demo）** 的存档修改工具。只读写 `%LOCALAPPDATA%\ProjectA\Saved\Saves` 下的 `.sav`，**不修改 Steam 游戏安装目录**（路径说明见 [docs/游戏与路径.md](./docs/游戏与路径.md)）。
+针对 **Seres Universalis: Three Kingdoms（Demo）** 的存档修改工具。改档操作读写 `%LOCALAPPDATA%\ProjectA\Saved\Saves` 下的 `.sav`。桌面版也能在用户指定的 `ProjectA\Content\Paks` 目录启停导入的小补丁包。路径说明见 [docs/游戏与路径.md](./docs/游戏与路径.md)。
 
 本仓库提供两种使用方式：
 

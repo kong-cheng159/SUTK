@@ -1,6 +1,6 @@
 <script setup>
 import { computed, h, ref, watch } from 'vue'
-import { useMessage, useDialog } from 'naive-ui'
+import { useMessage } from 'naive-ui'
 import { store, loadTeamsInSave } from '../store'
 import { api } from '../api'
 import { appendLog } from '../log'
@@ -15,7 +15,6 @@ import {
 } from '../useTablePagination'
 
 const message = useMessage()
-const dialog = useDialog()
 const { generalLabelAt } = useGeneralLabel()
 const { troopKindLabel, troopKindTitle } = useTroopKindLabel()
 
@@ -83,48 +82,56 @@ function clearSelection() {
   store.selectedTeamPresetIds = []
 }
 
-function deploy() {
-  if (!store.current) {
-    message.warning('请先选择存档')
-    return
+const reviewOpen = ref(false)
+const requesting = ref(false)
+const preview = ref(null)
+const deployResult = ref(null)
+const previewUpdated = ref(false)
+let deployRequest
+
+const reviewRows = computed(() => deployResult.value?.rows || preview.value?.rows || [])
+const readyCount = computed(() => deployResult.value?.created.length
+  ?? reviewRows.value.filter((row) => row.canCreate).length)
+
+async function reviewDeployment() {
+  if (!store.current || !deployCityKey.value || !store.selectedTeamPresetIds.length) return
+  deployRequest = {
+    name: store.current,
+    city_key: deployCityKey.value,
+    preset_ids: [...store.selectedTeamPresetIds],
   }
-  if (!store.selectedTeamPresetIds.length) {
-    message.warning('请勾选要创建的编队预设')
-    return
+  requesting.value = true
+  try {
+    const data = await api('/api/teams/deploy/preview', deployRequest)
+    preview.value = data.preview
+    deployResult.value = null
+    previewUpdated.value = false
+    reviewOpen.value = true
+  } catch (e) {
+    message.error(e.message || '预检失败')
+  } finally {
+    requesting.value = false
   }
-  if (!deployCityKey.value) {
-    message.warning('请选择目标城市')
-    return
+}
+
+async function confirmDeployment() {
+  if (requesting.value || !preview.value || !readyCount.value || deployResult.value) return
+  requesting.value = true
+  try {
+    const data = await api('/api/teams/deploy', { ...deployRequest, preview: preview.value })
+    if (data.stale) {
+      preview.value = data.preview
+      previewUpdated.value = true
+      return
+    }
+    deployResult.value = data
+    if (data.troops && store.current === data.name) await loadTeamsInSave()
+  } catch (e) {
+    message.error(e.message || '创建失败')
+    appendLog(e.message)
+  } finally {
+    requesting.value = false
   }
-  const city = store.cities.find((c) => c.key === deployCityKey.value)
-  const cityLabel = city?.cn || deployCityKey.value
-  const n = store.selectedTeamPresetIds.length
-  dialog.warning({
-    title: '创建三人编队',
-    content:
-      `在「${cityLabel}」创建 ${n} 支部队？\n` +
-      '每支 = 主将 + 2 副将；武将须空闲且不在其他队。\n' +
-      '兵种列标注「·唯一」或「·限N」表示本势力可创建支数；全选二十支时若超出上限会自动跳过并写日志。',
-    positiveText: '创建',
-    negativeText: '取消',
-    onPositiveClick: async () => {
-      try {
-        const data = await api('/api/teams/deploy', {
-          name: store.current,
-          city_key: deployCityKey.value,
-          preset_ids: store.selectedTeamPresetIds,
-        })
-        appendLog((data.lines || []).join('\n'))
-        message.success('已写入存档，可在「存档部队」查看')
-        await loadTeamsInSave()
-        return true
-      } catch (e) {
-        message.error(e.message || '创建失败')
-        appendLog(e.message)
-        return false
-      }
-    },
-  })
 }
 
 const selectedPresets = computed(() => {
@@ -241,20 +248,21 @@ const presetPickColumns = [
             :disabled="!playerCityOptions.length"
             filterable
             size="small"
-            style="min-width: 220px; max-width: 280px"
+            class="team-deploy-city-select"
           />
         </n-form-item>
         <n-button
           type="primary"
           size="small"
-          :disabled="!store.selectedTeamPresetIds.length || !deployCityKey"
-          @click="deploy"
+          :disabled="!store.current || !selectedPresets.length || !deployCityKey"
+          :loading="requesting && !reviewOpen"
+          @click="reviewDeployment"
         >
-          创建 {{ store.selectedTeamPresetIds.length || 0 }} 支编队
+          {{ selectedPresets.length ? `预检 ${selectedPresets.length} 支` : '预检编队' }}
         </n-button>
       </div>
       <p class="team-deploy-hint">
-        勾选预设写入存档；二十支可「全选」。每支含 <strong>3 名武将</strong>；「编制」为创建后单队士兵数（healthyNum）。
+        选择目标城市和预设，先核对预检结果，再确认写入。
       </p>
       <p v-if="staffingSummary" class="team-deploy-staffing">
         已选 {{ staffingSummary.teams }} 支 · 武将 {{ staffingSummary.generals }} 人
@@ -272,7 +280,7 @@ const presetPickColumns = [
         <div class="team-deploy-pick-title">
           <n-text strong>选择预设</n-text>
           <n-text depth="3">
-            共 {{ store.teamPresets.length }} · 已选 {{ store.selectedTeamPresetIds.length }}
+            共 {{ store.teamPresets.length }} 条 · 已选 {{ selectedPresets.length }} 支
           </n-text>
         </div>
         <div class="team-deploy-pick-actions">
@@ -305,7 +313,7 @@ const presetPickColumns = [
           />
         </div>
         <div class="table-stack-foot">
-          <n-text depth="3">共 {{ store.teamPresets.length }} 条</n-text>
+          <n-text depth="3">每支编队的编制以表格为准</n-text>
           <n-pagination
             v-model:page="pagination.page"
             v-model:page-size="pagination.pageSize"
@@ -318,16 +326,75 @@ const presetPickColumns = [
       </div>
       <n-empty v-else size="small" description="请先在「编队预设」恢复或保存模板" />
     </section>
+
+    <n-modal
+      v-model:show="reviewOpen"
+      preset="card"
+      :title="deployResult ? '创建结果' : '编队预检'"
+      class="team-review-modal"
+      :closable="!requesting"
+      :mask-closable="false"
+      :close-on-esc="!requesting"
+    >
+      <template v-if="preview">
+        <dl class="team-review-target">
+          <div><dt>目标存档</dt><dd>{{ deployResult?.name || preview.name }}</dd></div>
+          <div><dt>目标城市</dt><dd>{{ deployResult?.city || preview.city }}</dd></div>
+        </dl>
+        <n-alert v-if="!deployResult && previewUpdated" type="warning" class="team-review-notice">
+          存档或预设发生变化，尚未写入。请核对更新后的结果再确认。
+        </n-alert>
+        <p class="team-review-summary" aria-live="polite">
+          {{ deployResult ? `已新增 ${readyCount} 支` : `可创建 ${readyCount} 支` }}
+          · {{ deployResult ? '已跳过' : '将跳过' }} {{ reviewRows.length - readyCount }} 支
+        </p>
+        <div class="team-review-scroll" role="region" aria-label="逐支编队结果" tabindex="0">
+          <n-table size="small" :bordered="false" :single-line="false">
+            <thead>
+              <tr><th scope="col">预设</th><th scope="col">状态</th><th scope="col">部队详情或跳过原因</th></tr>
+            </thead>
+            <tbody>
+              <tr v-for="row in reviewRows" :key="row.presetId">
+                <td>{{ row.presetName }}</td>
+                <td>
+                  <n-tag :type="row.canCreate ? 'success' : 'warning'" size="small" :bordered="false">
+                    {{ row.canCreate ? (deployResult ? '已创建' : '可创建') : (deployResult ? '已跳过' : '将跳过') }}
+                  </n-tag>
+                </td>
+                <td v-if="row.canCreate">
+                  {{ row.troopKindCn }} · {{ row.staffing.toLocaleString() }} 人
+                  <span v-if="deployResult"> · #{{ row.troopId }}</span>
+                  <div class="hint">{{ row.generals_cn.join(' / ') }}</div>
+                </td>
+                <td v-else>{{ row.reason }}</td>
+              </tr>
+            </tbody>
+          </n-table>
+        </div>
+        <p v-if="deployResult?.troops" class="hint team-review-notice">
+          请回游戏主菜单，期间不要保存，然后重新加载上方显示的存档。
+        </p>
+      </template>
+      <template #footer>
+        <div class="team-review-actions">
+          <n-button :disabled="requesting" @click="reviewOpen = false">
+            {{ deployResult || !readyCount ? '关闭' : '取消' }}
+          </n-button>
+          <n-button
+            v-if="!deployResult && readyCount"
+            type="primary"
+            :loading="requesting"
+            @click="confirmDeployment"
+          >确认创建 {{ readyCount }} 支</n-button>
+        </div>
+      </template>
+    </n-modal>
   </div>
 </template>
 
 <style scoped>
-.team-deploy-page {
-  gap: 10px;
-}
-
 .team-deploy-bar {
-  padding: 10px 12px;
+  padding: 16px;
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -336,30 +403,37 @@ const presetPickColumns = [
 .team-deploy-bar-main {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-end;
-  gap: 12px;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
 }
 
 .team-deploy-city {
   margin-bottom: 0;
-  flex: 0 1 auto;
+  flex: 1 1 240px;
+  max-width: 360px;
+  min-width: 0;
+}
+
+.team-deploy-city-select {
+  min-width: 0;
 }
 
 .team-deploy-staffing {
-  margin: 6px 0 0;
-  font-size: 12px;
-  color: var(--n-text-color-3);
+  margin: 0;
+  font-size: 13px;
+  color: var(--app-ink);
 }
 
 .team-deploy-hint {
   margin: 0;
-  font-size: 12px;
+  font-size: 13px;
   color: var(--app-ink-muted, var(--n-text-color-3));
   line-height: 1.45;
 }
 
 .team-deploy-pick {
-  padding: 10px 12px 12px;
+  padding: 16px;
   display: flex;
   flex-direction: column;
   gap: 8px;
@@ -397,7 +471,55 @@ const presetPickColumns = [
 }
 
 .team-deploy-table-wrap :deep(.cell-kind-unique) {
-  color: var(--app-accent-deep, #b45309);
+  color: #854b14;
   font-weight: 600;
+}
+
+.team-review-modal {
+  width: min(760px, calc(100vw - 32px));
+}
+
+.team-review-target {
+  margin: 0;
+  display: grid;
+  gap: 4px;
+}
+
+.team-review-target div {
+  display: grid;
+  grid-template-columns: 64px minmax(0, 1fr);
+  gap: 8px;
+}
+
+.team-review-target dt {
+  color: var(--app-ink-muted);
+}
+
+.team-review-target dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+  font-weight: 600;
+}
+
+.team-review-notice, .team-review-summary {
+  margin: 16px 0 8px;
+}
+
+.team-review-scroll {
+  max-height: min(50dvh, 420px);
+  overflow: auto;
+  border: 1px solid var(--app-border);
+  border-radius: var(--app-radius-sm);
+}
+
+.team-review-scroll :deep(th) {
+  position: sticky;
+  top: 0;
+}
+
+.team-review-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 8px;
 }
 </style>

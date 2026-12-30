@@ -4,11 +4,8 @@ import { store } from '../store'
 import { STATS, STAT_NAME } from '../constants'
 import { useTableMaxHeight } from '../useTableMaxHeight'
 
-const layoutRef = ref(null)
-const tableMaxHeight = useTableMaxHeight(layoutRef)
-/** 预留底部操作栏高度 */
-const tableHeight = computed(() => Math.max(220, tableMaxHeight.value))
-const configScrollHeight = computed(() => Math.max(160, tableMaxHeight.value - 8))
+const listRef = ref(null)
+const tableHeight = useTableMaxHeight(listRef)
 
 const modules = computed(() => store.status?.modules || [])
 const capLabel = computed(() => store.status?.cap_label || {})
@@ -48,12 +45,12 @@ const checkedSaveKeys = computed({
     <n-alert v-if="store.status && store.status.saves_dir_ok === false" type="error" :bordered="false" class="saves-tip">
       存档目录不可用：{{ store.status.saves_dir }}。请到「设置 → 存档路径」修改。
     </n-alert>
-    <n-alert v-else type="info" :bordered="false" class="saves-tip">
+    <p v-else class="hint saves-tip">
       勾选存档和模块后再应用。改完请退出到主菜单重新读档。
-    </n-alert>
+    </p>
 
-    <div ref="layoutRef" class="saves-layout">
-      <section class="saves-list">
+    <div class="saves-layout">
+      <section ref="listRef" class="panel-surface saves-list">
         <div class="saves-list-head">
           <n-text strong>存档列表</n-text>
           <n-text depth="3">共 {{ saveRows.length }} 个 · 已选 {{ checkedSaveKeys.length }} 个</n-text>
@@ -72,19 +69,17 @@ const checkedSaveKeys = computed({
         />
       </section>
 
-      <aside class="saves-side">
-        <n-card class="saves-config" title="模块与目标值" size="small" :bordered="true">
-          <n-scrollbar :style="{ maxHeight: configScrollHeight + 'px' }">
+      <aside class="panel-surface saves-side" aria-labelledby="saves-config-title">
+        <h2 id="saves-config-title" class="saves-config-title">模块与目标值</h2>
+          <div class="saves-config-scroll" tabindex="0" role="region" aria-label="模块与目标值">
             <div class="saves-config-form">
-              <n-checkbox-group v-model:value="store.sections">
-                <n-space vertical size="small">
+              <n-checkbox-group v-model:value="store.sections" class="saves-modules">
                   <n-checkbox
                     v-for="m in modules"
                     :key="m.key"
                     :value="m.key"
                     :label="m.name"
                   />
-                </n-space>
               </n-checkbox-group>
               <n-divider style="margin:12px 0" />
               <n-form label-placement="left" label-width="88" size="small">
@@ -108,8 +103,7 @@ const checkedSaveKeys = computed({
                 </n-form-item>
               </n-form>
             </div>
-          </n-scrollbar>
-        </n-card>
+          </div>
       </aside>
     </div>
 
@@ -120,11 +114,6 @@ const checkedSaveKeys = computed({
 </template>
 
 <style scoped>
-.saves-page {
-  min-height: 0;
-  overflow: hidden;
-}
-
 .saves-tip {
   flex-shrink: 0;
 }
@@ -133,8 +122,9 @@ const checkedSaveKeys = computed({
   flex: 1 1 0;
   min-height: 0;
   display: grid;
-  grid-template-columns: minmax(320px, 1fr) 360px;
-  gap: 14px;
+  grid-template-columns: minmax(0, 1fr) minmax(232px, 30%);
+  grid-template-rows: minmax(0, 1fr);
+  gap: 16px;
   overflow: hidden;
 }
 
@@ -143,12 +133,8 @@ const checkedSaveKeys = computed({
   min-height: 0;
   display: flex;
   flex-direction: column;
-  gap: 10px;
-  padding: 10px 12px 12px;
-  border: 1px solid var(--app-border);
-  border-radius: var(--app-radius);
-  background: var(--app-surface);
-  box-shadow: var(--app-shadow-sm);
+  gap: 8px;
+  padding: 16px;
   box-sizing: border-box;
   overflow: hidden;
 }
@@ -158,7 +144,7 @@ const checkedSaveKeys = computed({
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  gap: 12px;
+  gap: 8px;
   flex-wrap: wrap;
 }
 
@@ -169,42 +155,62 @@ const checkedSaveKeys = computed({
 }
 
 .saves-side {
+  display: grid;
+  grid-template-rows: auto minmax(0, 1fr);
   min-height: 0;
   min-width: 0;
   overflow: hidden;
 }
 
-.saves-config :deep(.n-card-header) {
-  padding: 10px 14px 8px;
+.saves-config-title {
+  margin: 0;
+  padding: 16px 16px 8px;
+  font-size: 16px;
+  font-weight: 600;
 }
 
-.saves-config :deep(.n-card__content) {
-  padding: 0 0 12px;
+.saves-config-scroll {
+  min-height: 0;
+  overflow: auto;
+  scrollbar-width: thin;
+  overscroll-behavior: contain;
 }
 
 .saves-config-form {
-  padding: 0 14px 4px;
+  padding: 0 16px 16px;
+}
+
+.saves-modules {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(90px, 1fr));
+  gap: 8px;
 }
 
 .saves-actions-bar {
   flex-shrink: 0;
-  margin-top: 10px;
-  padding: 14px 16px;
+  padding: 16px;
   border: 1px solid var(--app-border);
   border-radius: var(--app-radius);
   background: var(--app-surface);
   box-shadow: var(--app-shadow-sm);
 }
 
-.saves-actions-bar :deep(.n-space) {
-  width: 100%;
-}
-
-.saves-actions-bar :deep(.n-space > div) {
-  gap: 10px !important;
+.saves-actions-bar :deep(.save-actions) {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 8px 16px;
 }
 
 .saves-table :deep(.n-data-table-wrapper) {
   width: 100%;
+}
+
+@media (max-width: 800px) {
+  .saves-layout {
+    grid-template-columns: minmax(0, 1fr);
+    grid-template-rows: 300px 320px;
+    flex: none;
+  }
 }
 </style>

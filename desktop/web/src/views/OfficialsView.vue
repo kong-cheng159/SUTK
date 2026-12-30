@@ -383,16 +383,12 @@ onUnmounted(() => tableRo?.disconnect())
 </template>
 
 <style scoped>
-.officials-page {
-  gap: 10px;
-}
-
 .officials-alert {
   margin-bottom: 0;
 }
 
 .officials-head {
-  padding: 10px 14px 12px;
+  padding: 16px;
   display: flex;
   flex-direction: column;
   gap: 10px;
@@ -500,8 +496,8 @@ onUnmounted(() => tableRo?.disconnect())
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px 12px;
-  padding: 8px 14px;
+  gap: 8px 16px;
+  padding: 16px;
 }
 
 .officials-search {

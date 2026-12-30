@@ -1,20 +1,16 @@
 <script setup>
 import { ref, computed, watch, onMounted } from 'vue'
 import {
-  NLayout,
-  NLayoutHeader,
-  NLayoutSider,
-  NLayoutContent,
   NMenu,
   NSelect,
   NTag,
   NButton,
-  NText,
   useDialog,
   useMessage,
 } from 'naive-ui'
 import { MENU, MENU_PARENT_DEFAULT } from './constants'
 import { menuIcon } from './menuIcons'
+import { sidebarMenuTheme } from './theme'
 import { appendLog } from './log'
 import { api } from './api'
 import { restartApiServer } from './restartApi'
@@ -52,6 +48,7 @@ import DiploView from './views/DiploView.vue'
 import CheckView from './views/CheckView.vue'
 import MemoryView from './views/MemoryView.vue'
 import GuideView from './views/GuideView.vue'
+import ModsView from './views/ModsView.vue'
 import SettingsView from './views/SettingsView.vue'
 import LogView from './views/LogView.vue'
 
@@ -87,6 +84,10 @@ function buildMenuOptions(items) {
 }
 
 const menuOptions = buildMenuOptions(MENU)
+const pageLabels = Object.fromEntries(MENU.flatMap((item) =>
+  (item.children || [item]).map(({ key, label }) => [key, label]),
+))
+const pageTitle = computed(() => pageLabels[page.value] || '存档')
 /** 编队二级菜单默认展开 */
 const menuExpandedKeys = ref(['generalsRoot', 'teamsRoot'])
 
@@ -225,7 +226,44 @@ function diploRowPayload(row) {
 </script>
 
 <template>
-        <n-layout style="height:100vh">
+        <div class="app-shell">
+          <aside class="app-sider">
+            <div class="app-brand"><span class="app-brand-mark" aria-hidden="true">S</span> SUTK 修改器</div>
+            <nav class="app-nav" aria-label="功能导航">
+              <n-menu
+                v-model:expanded-keys="menuExpandedKeys"
+                :value="page"
+                :options="menuOptions"
+                :theme-overrides="sidebarMenuTheme"
+                :icon-size="18"
+                :indent="18"
+                @update:value="onPage"
+              />
+            </nav>
+          </aside>
+          <div class="app-workspace">
+          <header class="app-header">
+            <div class="active-save">
+              <span class="active-save-label">当前存档</span>
+              <n-select
+                v-model:value="store.current"
+                :options="saveOptions"
+                placeholder="选择存档"
+                aria-label="当前存档"
+                filterable
+                size="small"
+              />
+            </div>
+            <div class="app-status" v-if="store.status">
+              <span class="game-status" :class="{ 'game-status-running': store.status.game_running }">
+                {{ store.status.game_running ? '游戏运行中' : '游戏未运行' }}
+              </span>
+              <n-tag size="small" :type="store.status.cfg?.auto_apply ? 'success' : 'default'" :bordered="false">
+                {{ store.status.cfg?.auto_apply ? '自动修改开' : '自动修改关' }}
+              </n-tag>
+              <n-tag size="small" :bordered="false">{{ store.status.admin ? '管理员' : '普通权限' }}</n-tag>
+            </div>
+          </header>
           <n-alert
             v-if="bootFailed"
             type="warning"
@@ -239,37 +277,8 @@ function diploRowPayload(row) {
               <n-button size="tiny" quaternary type="primary" style="margin-top:6px" @click="startup">重试连接</n-button>
             </template>
           </n-alert>
-          <n-layout-header bordered class="app-header" style="height:56px;padding:0 20px;display:flex;align-items:center;gap:14px">
-            <n-text strong class="app-title">SUTK 修改器</n-text>
-            <n-select
-              v-model:value="store.current"
-              :options="saveOptions"
-              placeholder="选择存档"
-              style="flex:1;max-width:480px"
-              size="small"
-            />
-            <n-tag size="small" :type="store.status?.game_running ? 'warning' : 'default'" bordered>
-              {{ store.status?.game_running ? '游戏运行中' : '游戏未运行' }}
-            </n-tag>
-            <n-tag size="small" :type="store.status?.cfg?.auto_apply ? 'success' : 'default'" bordered>
-              {{ store.status?.cfg?.auto_apply ? '自动修改 开' : '自动修改 关' }}
-            </n-tag>
-            <n-tag size="small" :type="store.status?.admin ? 'success' : 'default'" bordered>
-              {{ store.status?.admin ? '管理员' : '普通权限' }}
-            </n-tag>
-          </n-layout-header>
-          <n-layout has-sider style="height:calc(100vh - 56px)">
-            <n-layout-sider bordered class="app-sider" :width="168" :native-scrollbar="false">
-              <n-menu
-                v-model:expanded-keys="menuExpandedKeys"
-                :value="page"
-                :options="menuOptions"
-                :icon-size="18"
-                :indent="20"
-                @update:value="onPage"
-              />
-            </n-layout-sider>
-            <n-layout-content class="app-content" content-style="padding:16px 20px 20px;display:flex;flex-direction:column;min-height:0">
+            <main class="app-content" aria-labelledby="page-title">
+              <h1 id="page-title" class="page-title">{{ pageTitle }}</h1>
               <n-spin
                 class="main-spin"
                 :show="store.loading"
@@ -278,17 +287,18 @@ function diploRowPayload(row) {
               >
                 <SavesView v-if="page === 'saves'">
                   <template #actions>
-                    <n-space vertical :size="12">
-                      <n-space wrap :size="[10, 10]">
+                    <div class="save-actions">
+                      <n-space wrap :size="8">
                         <n-button type="primary" @click="run(() => applySections(store.sections))">应用勾选</n-button>
                         <n-button @click="run(() => applySections(['tech']))">只满科技</n-button>
                         <n-button @click="run(() => applySections(['money']))">只满金钱</n-button>
                         <n-button @click="run(() => applySections(['conscript', 'food']))">兵役+粮食</n-button>
                         <n-button @click="run(() => applySections(['troop']))">只补兵力</n-button>
                       </n-space>
-                      <n-space wrap :size="[10, 10]">
+                      <n-space wrap :size="8">
                         <n-button
                           type="error"
+                          secondary
                           @click="
                             run(() => {
                               const names = namesOrCurrent()
@@ -303,7 +313,7 @@ function diploRowPayload(row) {
                         <n-button @click="run(saveConfig)">保存勾选和数值</n-button>
                         <n-button @click="run(loadSaves)">刷新存档</n-button>
                       </n-space>
-                    </n-space>
+                    </div>
                   </template>
                 </SavesView>
 
@@ -629,6 +639,7 @@ function diploRowPayload(row) {
                 </MemoryView>
 
                 <GuideView v-else-if="page === 'guide'" />
+                <ModsView v-else-if="page === 'mods'" />
 
                 <LogView v-else-if="page === 'log'" />
 
@@ -668,7 +679,7 @@ function diploRowPayload(row) {
                   </template>
                 </SettingsView>
               </n-spin>
-            </n-layout-content>
-          </n-layout>
-        </n-layout>
+            </main>
+          </div>
+        </div>
 </template>

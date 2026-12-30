@@ -35,6 +35,7 @@ const ICON_BY_KEY = {
   memory: HardwareChipOutline,
   guide: BookOutline,
   log: ReaderOutline,
+  mods: BuildOutline,
   settings: SettingsOutline,
 }
 

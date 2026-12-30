@@ -38,6 +38,7 @@ export const MENU = [
       { label: '存档检查', key: 'check' },
       { label: '内存修改', key: 'memory' },
       { label: '操作记录', key: 'log' },
+      { label: 'Mod 管理', key: 'mods' },
     ],
   },
   { label: '说明', key: 'guide' },

@@ -29,7 +29,7 @@ export const store = reactive({
   mem: null,
   auditText: '',
   history: [],
-  guideHtml: '',
+  guide: { html: '', sections: [] },
   guideReady: false,
   orphansText: '',
   loading: false,
@@ -59,6 +59,7 @@ export const store = reactive({
   /** 创建编队页勾选的预设 id */
   selectedTeamPresetIds: [],
   teamsInSave: [],
+  teamsInSaveName: '',
   /** troopKindId → 中文兵种名（来自游戏 locres） */
   troopKindLabels: {},
 })
@@ -339,7 +340,7 @@ export async function loadMem() {
 export async function loadGuide(renderMarkdown) {
   if (store.guideReady) return
   const data = await api('/api/guide')
-  store.guideHtml = renderMarkdown(data.text)
+  store.guide = renderMarkdown(data.text)
   store.guideReady = true
 }
 
@@ -354,15 +355,23 @@ export async function loadTeamPresetsPage() {
 }
 
 export async function loadTeamsInSave() {
-  if (!store.current) {
+  const name = store.current
+  if (!name) {
     store.teamsInSave = []
+    store.teamsInSaveName = ''
     return
   }
   try {
-    const data = await api('/api/teams?name=' + encodeURIComponent(store.current))
-    store.teamsInSave = data.teams || []
+    const data = await api('/api/teams?name=' + encodeURIComponent(name))
+    if (store.current === name) {
+      store.teamsInSave = data.teams || []
+      store.teamsInSaveName = name
+    }
   } catch {
-    store.teamsInSave = []
+    if (store.current === name) {
+      store.teamsInSave = []
+      store.teamsInSaveName = ''
+    }
   }
 }
 

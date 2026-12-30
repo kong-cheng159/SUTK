@@ -1,4 +1,5 @@
 <script setup>
+import GeneralDispatchView from './GeneralDispatchView.vue'
 import { ref, computed, h, watch } from 'vue'
 import { NInputNumber, NButton, NInput, NSelect, NCheckbox, NSpace } from 'naive-ui'
 import { store } from '../store'
@@ -229,11 +230,14 @@ const externColumns = computed(() => {
 
 <template>
   <div class="page-fill">
-    <n-tabs v-model:value="tab" type="segment" style="width:fit-content" @update:value="(v) => v === 'extern' && $emit('reload-extern')">
-      <n-tab-pane name="save" tab="存档武将" />
-      <n-tab-pane name="extern" tab="自建模板" />
-    </n-tabs>
-    <template v-if="tab === 'save'">
+    <n-radio-group v-model:value="tab" size="small" aria-label="武将功能" style="flex:none"
+      @update:value="(v) => v === 'extern' && $emit('reload-extern')">
+      <n-radio-button value="save">存档武将</n-radio-button>
+      <n-radio-button value="dispatch">武将调度</n-radio-button>
+      <n-radio-button value="extern">自建模板</n-radio-button>
+    </n-radio-group>
+    <GeneralDispatchView v-if="tab === 'dispatch'" />
+    <template v-else-if="tab === 'save'">
       <p class="hint">{{ store.generalHint }}</p>
       <n-space>
         <n-input v-model:value="search" placeholder="筛选武将名" clearable style="width:220px" />

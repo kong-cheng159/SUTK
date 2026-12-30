@@ -86,6 +86,10 @@ foreach ($doc in @($docDesktop, 'README.md', $docConsole)) { Copy-RepoDoc $doc }
 $desk = Join-Path $dest 'desktop'
 New-Item -ItemType Directory -Path $desk | Out-Null
 Copy-Item -LiteralPath (Join-Path $repo 'desktop\server.py') -Destination $desk
+Copy-Item -LiteralPath (Join-Path $repo 'desktop\mod_manager.py') -Destination $desk
+$modTools = Join-Path $desk 'tools'
+New-Item -ItemType Directory -Path $modTools | Out-Null
+Copy-Item -LiteralPath (Join-Path $repo 'desktop\tools\repak.exe') -Destination $modTools
 foreach ($extra in @(
         'names_zh.json', 'cities_zh.json', 'troop_kinds_zh.json',
         'officials_han_staffing.json', 'game_titles_zh.json'

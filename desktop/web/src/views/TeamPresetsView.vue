@@ -336,10 +336,6 @@ const presetColumns = [
 </template>
 
 <style scoped>
-.team-presets-page {
-  gap: 10px;
-}
-
 .team-presets-hint {
   margin-bottom: 0;
 }
@@ -349,7 +345,7 @@ const presetColumns = [
 }
 
 .team-presets-panel {
-  padding: 10px 12px 12px;
+  padding: 16px;
   flex: 1 1 auto;
   display: flex;
   flex-direction: column;
@@ -362,7 +358,7 @@ const presetColumns = [
   flex-wrap: wrap;
   align-items: center;
   justify-content: space-between;
-  gap: 8px 12px;
+  gap: 8px 16px;
 }
 
 .team-presets-actions {

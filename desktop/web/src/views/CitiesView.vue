@@ -8,6 +8,7 @@ import {
   SearchOutline,
 } from '@vicons/ionicons5'
 import { store } from '../store'
+import CitySupport from './CitySupport.vue'
 import { useTableMaxHeight } from '../useTableMaxHeight'
 import {
   useTablePagination,
@@ -21,6 +22,7 @@ const search = ref('')
 /** 任命太守等操作时默认只看本国，避免误以为会改他国 */
 const playerOnly = ref(true)
 const checkedKeys = ref([])
+watch(() => store.current, () => { checkedKeys.value = [] })
 const pagination = useTablePagination(20)
 const tableSort = useTableSort(pagination)
 
@@ -76,13 +78,18 @@ const repairOptions = computed(() => [
 defineExpose({ checkedKeys })
 
 const SELECTION_W = 40
-const DATA_COLS = 6
+const DATA_COLS = 10
+const tableWidth = computed(() => Math.max(1040, tableWrapWidth.value))
+const buildingNames = {
+  NongZhuang: '农庄', JiShi: '集市', ZhouPeng: '粥棚', SiMiao: '寺庙', FangXianTai: '访贤台',
+  MuBingSuo: '募兵所', ShangYeShu: '商业署', NongJi: '农籍', WaiJiaoFu: '外交府', JunYiFu: '军议府',
+}
 
 const columns = computed(() => {
-  const rest = Math.max(0, tableWrapWidth.value - SELECTION_W)
+  const rest = tableWidth.value - SELECTION_W
   const base = Math.max(56, Math.floor(rest / DATA_COLS))
   let used = SELECTION_W + base * DATA_COLS
-  const lastExtra = tableWrapWidth.value - used
+  const lastExtra = tableWidth.value - used
   const w = (i) => base + (i === DATA_COLS - 1 ? lastExtra : 0)
   return [
     { type: 'selection', width: SELECTION_W },
@@ -138,6 +145,11 @@ const columns = computed(() => {
       sorter: (a, b) => String(a.prefect).localeCompare(String(b.prefect), 'zh-CN'),
       sortOrder: tableSort.sortOrderFor('prefect'),
     },
+    { title: '金钱记录', key: 'money', width: w(6), align: 'right' },
+    { title: '粮食记录', key: 'food', width: w(7), align: 'right' },
+    { title: '城防', key: 'wall', width: w(8), render: (r) => r.wall == null ? '—' : `${r.wall} / ${r.wallMax ?? '—'}` },
+    { title: '建筑概况', key: 'buildings', width: w(9), ellipsis: { tooltip: true }, render: (r) =>
+      r.buildings?.map((b) => `${buildingNames[b.kind] || b.kind}${b.damaged ? '（受损）' : ''}`).join('、') || '—' },
   ]
 })
 
@@ -172,6 +184,7 @@ onUnmounted(() => ro?.disconnect())
       <n-checkbox v-model:checked="playerOnly" size="small">仅我国</n-checkbox>
       <span v-if="selectedCount" class="cities-selection">已选 {{ selectedCount }} 座</span>
       <div class="cities-toolbar-actions">
+        <CitySupport :keys="checkedKeys" />
         <slot name="toolbar" />
       </div>
     </div>
@@ -262,6 +275,7 @@ onUnmounted(() => ro?.disconnect())
           striped
           size="small"
           :max-height="tableMaxHeight"
+          :scroll-x="tableWidth"
           :scrollbar-props="{ contentStyle: 'padding-bottom: 12px' }"
           :columns="columns"
           :data="pagedCities"
@@ -286,16 +300,12 @@ onUnmounted(() => ro?.disconnect())
 </template>
 
 <style scoped>
-.cities-page {
-  gap: 10px;
-}
-
 .cities-toolbar {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
-  gap: 10px 14px;
-  padding: 10px 14px;
+  gap: 8px 16px;
+  padding: 16px;
 }
 
 .cities-search {
@@ -329,7 +339,7 @@ onUnmounted(() => ro?.disconnect())
   display: flex;
   align-items: center;
   gap: 10px;
-  padding: 10px 16px;
+  padding: 16px;
   border-bottom: 1px solid var(--app-border, #e2e8f0);
   background: linear-gradient(180deg, #fafbfc 0%, #fff 100%);
 }
@@ -379,7 +389,7 @@ onUnmounted(() => ro?.disconnect())
   display: flex;
   flex-direction: column;
   gap: 10px;
-  padding: 14px 16px 16px;
+  padding: 16px;
   min-height: 172px;
 }
 
