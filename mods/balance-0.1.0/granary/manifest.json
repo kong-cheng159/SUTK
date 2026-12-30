@@ -1,0 +1,455 @@
+{
+  "name": "粮仓扩容：储备上限加成翻倍",
+  "version": "0.1.0",
+  "steam_build_id": "26970812",
+  "executable_sha256": "34866f7c54728c763e5ea224cad388fbb446ba811c77f3df6deacf575d485376",
+  "source_tables": {
+    "UnitEffect": "36762e652c2919f8492db362f5b12e6a735958b4b701ea6292f52866d2bf0251",
+    "ArchitectureBuffEffect": "475c425f708a85520f41a9f6a870cb4169d2795b9506244a7344ed30b5b5ca27"
+  },
+  "changes": [
+    {
+      "table": "UnitEffect",
+      "row": "City7_1-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City7_2-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City7_3-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City7_4-ReLmtA",
+      "field": "Value",
+      "before": 500,
+      "after": 1000
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City7_5-ReLmtA",
+      "field": "Value",
+      "before": 600,
+      "after": 1200
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City7_6-ReLmtA",
+      "field": "Value",
+      "before": 700,
+      "after": 1400
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City7_7-ReLmtA",
+      "field": "Value",
+      "before": 800,
+      "after": 1600
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City7_8-ReLmtA",
+      "field": "Value",
+      "before": 1000,
+      "after": 2000
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City7_9-ReLmtA",
+      "field": "Value",
+      "before": 1200,
+      "after": 2400
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City3_1-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City3_2-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City3_3-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City3_4-ReLmtA",
+      "field": "Value",
+      "before": 500,
+      "after": 1000
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City3_5-ReLmtA",
+      "field": "Value",
+      "before": 600,
+      "after": 1200
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City5_1-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City5_2-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City5_3-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City5_4-ReLmtA",
+      "field": "Value",
+      "before": 500,
+      "after": 1000
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City5_5-ReLmtA",
+      "field": "Value",
+      "before": 600,
+      "after": 1200
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City5_6-ReLmtA",
+      "field": "Value",
+      "before": 700,
+      "after": 1400
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City5_7-ReLmtA",
+      "field": "Value",
+      "before": 800,
+      "after": 1600
+    },
+    {
+      "table": "UnitEffect",
+      "row": "Pass_1-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "Pass_2-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "Pass_3-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "Pass_4-ReLmtA",
+      "field": "Value",
+      "before": 500,
+      "after": 1000
+    },
+    {
+      "table": "UnitEffect",
+      "row": "Port_1-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "Port_2-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "Port_3-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "Port_4-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "Port_5-ReLmtA",
+      "field": "Value",
+      "before": 500,
+      "after": 1000
+    },
+    {
+      "table": "UnitEffect",
+      "row": "MuBingSuo_8-ReLmtA",
+      "field": "Value",
+      "before": 100,
+      "after": 200
+    },
+    {
+      "table": "UnitEffect",
+      "row": "MuBingSuo_9-ReLmtA",
+      "field": "Value",
+      "before": 200,
+      "after": 400
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtAdd100",
+      "field": "Value",
+      "before": 100,
+      "after": 200
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtAdd200",
+      "field": "Value",
+      "before": 200,
+      "after": 400
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtAdd300",
+      "field": "Value",
+      "before": 300,
+      "after": 600
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtAdd400",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtAdd500",
+      "field": "Value",
+      "before": 500,
+      "after": 1000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtMulti500",
+      "field": "Value",
+      "before": 500,
+      "after": 1000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtMulti1000",
+      "field": "Value",
+      "before": 1000,
+      "after": 2000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtMulti1500",
+      "field": "Value",
+      "before": 1500,
+      "after": 3000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtMulti2000",
+      "field": "Value",
+      "before": 2000,
+      "after": 4000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtMulti2500",
+      "field": "Value",
+      "before": 2500,
+      "after": 5000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtMulti3000",
+      "field": "Value",
+      "before": 3000,
+      "after": 6000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtMulti3500",
+      "field": "Value",
+      "before": 3500,
+      "after": 7000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtMulti4000",
+      "field": "Value",
+      "before": 4000,
+      "after": 8000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtMulti4500",
+      "field": "Value",
+      "before": 4500,
+      "after": 9000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtMulti5000",
+      "field": "Value",
+      "before": 5000,
+      "after": 10000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "AFea16-2",
+      "field": "Value",
+      "before": 10000,
+      "after": 20000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "Fea78",
+      "field": "Value",
+      "before": 500,
+      "after": 1000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "Tal11",
+      "field": "Value",
+      "before": 50,
+      "after": 100
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "Fea96-2",
+      "field": "Value",
+      "before": 1000,
+      "after": 2000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "Fea131-1",
+      "field": "Value",
+      "before": 100,
+      "after": 200
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "Fea174",
+      "field": "Value",
+      "before": 1000,
+      "after": 2000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "Fea207",
+      "field": "Value",
+      "before": 2000,
+      "after": 4000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "MLiubei35-3",
+      "field": "Value",
+      "before": 10000,
+      "after": 20000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "Mcaocao14-2",
+      "field": "Value",
+      "before": 2000,
+      "after": 4000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "MSunjian12",
+      "field": "Value",
+      "before": 3000,
+      "after": 6000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "City5-2",
+      "field": "Value",
+      "before": 1000,
+      "after": 2000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "City10-1",
+      "field": "Value",
+      "before": 1500,
+      "after": 3000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "City13-2",
+      "field": "Value",
+      "before": 1000,
+      "after": 2000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "City28-1",
+      "field": "Value",
+      "before": 2000,
+      "after": 4000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "csceshi2009",
+      "field": "Value",
+      "before": 10,
+      "after": 20
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "csceshi2010",
+      "field": "Value",
+      "before": 1000,
+      "after": 2000
+    }
+  ],
+  "pak_sha256": "d565c176631e7ccfefee264e1b9d7b77797d0488b411db4ba77acfd6126f3e5d",
+  "game_tested": false
+}

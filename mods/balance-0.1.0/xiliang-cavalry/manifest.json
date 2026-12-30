@@ -1,0 +1,97 @@
+{
+  "name": "西凉铁骑：突击平衡",
+  "version": "0.1.0",
+  "steam_build_id": "26970812",
+  "executable_sha256": "34866f7c54728c763e5ea224cad388fbb446ba811c77f3df6deacf575d485376",
+  "source_tables": {
+    "TroopKind": "f4984ea01e4b450e7af92ecb24af03d81c0374a2b9f09374fa98d955b42162b6"
+  },
+  "changes": [
+    {
+      "table": "TroopKind",
+      "row": "47",
+      "field": "Attack",
+      "before": 105,
+      "after": 116
+    },
+    {
+      "table": "TroopKind",
+      "row": "47",
+      "field": "Movability",
+      "before": 90.0,
+      "after": 99.0
+    },
+    {
+      "table": "TroopKind",
+      "row": "47",
+      "field": "Price",
+      "before": 0.007499999832361937,
+      "after": 0.008249999955296516
+    },
+    {
+      "table": "TroopKind",
+      "row": "47_1",
+      "field": "Attack",
+      "before": 126,
+      "after": 139
+    },
+    {
+      "table": "TroopKind",
+      "row": "47_1",
+      "field": "Movability",
+      "before": 90.0,
+      "after": 99.0
+    },
+    {
+      "table": "TroopKind",
+      "row": "47_1",
+      "field": "Price",
+      "before": 0.014999999664723873,
+      "after": 0.016499999910593033
+    },
+    {
+      "table": "TroopKind",
+      "row": "47_2",
+      "field": "Attack",
+      "before": 147,
+      "after": 162
+    },
+    {
+      "table": "TroopKind",
+      "row": "47_2",
+      "field": "Movability",
+      "before": 90.0,
+      "after": 99.0
+    },
+    {
+      "table": "TroopKind",
+      "row": "47_2",
+      "field": "Price",
+      "before": 0.029999999329447746,
+      "after": 0.032999999821186066
+    },
+    {
+      "table": "TroopKind",
+      "row": "47_3",
+      "field": "Attack",
+      "before": 168,
+      "after": 185
+    },
+    {
+      "table": "TroopKind",
+      "row": "47_3",
+      "field": "Movability",
+      "before": 90.0,
+      "after": 99.0
+    },
+    {
+      "table": "TroopKind",
+      "row": "47_3",
+      "field": "Price",
+      "before": 0.05999999865889549,
+      "after": 0.06599999964237213
+    }
+  ],
+  "pak_sha256": "f6b346bc9e402acc0ca81b87fe64f389fe7a21ec9a69db3e1707f2b18f684afd",
+  "game_tested": false
+}

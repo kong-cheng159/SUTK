@@ -1,0 +1,2099 @@
+{
+  "name": "官职编制增强：温和档",
+  "version": "0.1.0",
+  "steam_build_id": "26970812",
+  "executable_sha256": "34866f7c54728c763e5ea224cad388fbb446ba811c77f3df6deacf575d485376",
+  "source_tables": {
+    "Official": "8a4d3e76ce20a8e6322ab9fabbb3b76ee16351695c19330681397303ca84c47a"
+  },
+  "changes": [
+    {
+      "table": "Official",
+      "row": "99",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "98",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "97",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "96",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "95",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "94",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "93",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "92",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "91",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "90",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "89",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "88",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "87",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "86",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "85",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "114",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "113",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "112",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "111",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "110",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "109",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "108",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "107",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "106",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "105",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "104",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "103",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "102",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "101",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "100",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "129",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "128",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "127",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "126",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "125",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "124",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "123",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "122",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "121",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "120",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "119",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "118",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "117",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "116",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "115",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "144",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "143",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "142",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "141",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "140",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "139",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "138",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "137",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "136",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "135",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "134",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "133",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "132",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "131",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "130",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "1104",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1103",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1102",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1101",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1100",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1099",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1098",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1097",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1096",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1095",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1094",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1093",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1092",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1091",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1090",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1089",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1088",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1087",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1086",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1085",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1084",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "1083",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "1082",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "1081",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "1119",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "1118",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "1117",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "1116",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "1115",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "1114",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "1113",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "1112",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "1111",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "1110",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "1109",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "1108",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "1107",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "1106",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "1105",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "1134",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "1133",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "1132",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "1131",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "1130",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "1129",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "1128",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "1127",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1126",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1125",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1124",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1123",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1122",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1121",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1120",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1144",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "1143",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "1142",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "1141",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "1140",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "1139",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "1138",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "1137",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "1136",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "1135",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "2076",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2075",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2074",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2073",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2072",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2071",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2070",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "2069",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "2068",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "2067",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "2066",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "2065",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "2088",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "2087",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "2086",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "2085",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "2084",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "2083",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "2082",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "2081",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "2080",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "2079",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "2078",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "2077",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "2098",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "2097",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "2096",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "2095",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "2094",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "2093",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2092",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2091",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2090",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2089",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2108",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "2107",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "2106",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "2105",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "2104",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "2103",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "2102",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "2101",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "2100",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "2099",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "3076",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "3075",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "3074",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "3073",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "3072",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "3071",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "3070",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "3069",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "3068",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "3067",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "3066",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "3065",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "3088",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "3087",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "3086",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "3085",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "3084",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "3083",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "3082",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "3081",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "3080",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "3079",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "3078",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "3077",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "3098",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "3097",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "3096",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "3095",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "3094",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "3093",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "3092",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "3091",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "3090",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "3089",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "3106",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "3105",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "3104",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "3103",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "3102",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "3101",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "3100",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "3099",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "4072",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4071",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4070",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4069",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4068",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4067",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4066",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "4065",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "4064",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "4063",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "4062",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "4061",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "4084",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "4083",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "4082",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "4081",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "4080",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "4079",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "4078",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "4077",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "4076",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "4075",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "4074",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "4073",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "4096",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "4095",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "4094",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "4093",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "4092",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "4091",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "4090",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4089",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4088",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4087",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4086",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4085",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4104",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "4103",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "4102",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "4101",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "4100",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "4099",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "4098",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "4097",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "5072",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5071",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5070",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5069",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5068",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5067",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5066",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "5065",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "5064",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "5063",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "5062",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "5061",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "5084",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "5083",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "5082",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "5081",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "5080",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "5079",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "5078",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "5077",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "5076",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "5075",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "5074",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "5073",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "5096",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "5095",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "5094",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "5093",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "5092",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "5091",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "5090",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5089",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5088",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5087",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5086",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5085",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5104",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "5103",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "5102",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "5101",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "5100",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "5099",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "5098",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "5097",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    }
+  ],
+  "pak_sha256": "5e9fa2bf863cd55aa8c155b401eb274400d15996d97d499e13b96dd38bafb388",
+  "game_tested": false
+}

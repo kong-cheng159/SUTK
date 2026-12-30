@@ -1,0 +1,153 @@
+{
+  "name": "特殊兵种扩编：五种唯一兵双队",
+  "version": "0.1.0",
+  "steam_build_id": "26970812",
+  "executable_sha256": "34866f7c54728c763e5ea224cad388fbb446ba811c77f3df6deacf575d485376",
+  "source_tables": {
+    "TroopKind": "f4984ea01e4b450e7af92ecb24af03d81c0374a2b9f09374fa98d955b42162b6"
+  },
+  "changes": [
+    {
+      "table": "TroopKind",
+      "row": "35",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "36",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "37",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "39",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "40",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "35_1",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "36_1",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "37_1",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "39_1",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "40_1",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "35_2",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "36_2",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "37_2",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "39_2",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "40_2",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "35_3",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "36_3",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "37_3",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "39_3",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "40_3",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    }
+  ],
+  "pak_sha256": "9c9edc75a30cce0601986e87faf26af9976df57a97fbc31abb28d3385be17c96",
+  "game_tested": false
+}

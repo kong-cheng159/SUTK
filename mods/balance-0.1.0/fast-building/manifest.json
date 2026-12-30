@@ -1,0 +1,1875 @@
+{
+  "name": "内政建设：半时七五折",
+  "version": "0.1.0",
+  "steam_build_id": "26970812",
+  "executable_sha256": "34866f7c54728c763e5ea224cad388fbb446ba811c77f3df6deacf575d485376",
+  "source_tables": {
+    "UnitBase": "ab383e3d39fb5a23db1a23b609b1c8386ed464fd401693e27269e3093259f5b9"
+  },
+  "changes": [
+    {
+      "table": "UnitBase",
+      "row": "City7_1",
+      "field": "BldgCost",
+      "before": 100,
+      "after": 75
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_1",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_2",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_3",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_4",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_5",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_6",
+      "field": "BldgCost",
+      "before": 6000,
+      "after": 4500
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_6",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_7",
+      "field": "BldgCost",
+      "before": 7000,
+      "after": 5250
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_7",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_8",
+      "field": "BldgCost",
+      "before": 8000,
+      "after": 6000
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_8",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_9",
+      "field": "BldgCost",
+      "before": 10000,
+      "after": 7500
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_9",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City3_1",
+      "field": "BldgCost",
+      "before": 100,
+      "after": 75
+    },
+    {
+      "table": "UnitBase",
+      "row": "City3_1",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City3_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "City3_2",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City3_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "City3_3",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City3_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "City3_4",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City3_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "City3_5",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_1",
+      "field": "BldgCost",
+      "before": 100,
+      "after": 75
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_1",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_2",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_3",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_4",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_5",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_6",
+      "field": "BldgCost",
+      "before": 6000,
+      "after": 4500
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_6",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_7",
+      "field": "BldgCost",
+      "before": 7000,
+      "after": 5250
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_7",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "Pass_1",
+      "field": "BldgCost",
+      "before": 100,
+      "after": 75
+    },
+    {
+      "table": "UnitBase",
+      "row": "Pass_1",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "Pass_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "Pass_2",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "Pass_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "Pass_3",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "Pass_4",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "Pass_4",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "Port_1",
+      "field": "BldgCost",
+      "before": 100,
+      "after": 75
+    },
+    {
+      "table": "UnitBase",
+      "row": "Port_1",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "Port_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "Port_2",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "Port_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "Port_3",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "Port_4",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "Port_4",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "Port_5",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "Port_5",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_5",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_5",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_6",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_7",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_7",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_8",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_8",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_9",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_9",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_5",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_6",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_7",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_7",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_8",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_8",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_5",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_6",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_7",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_7",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_8",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_8",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_9",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_9",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_5",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_6",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_7",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_7",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_8",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_8",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_9",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_9",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_10",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_10",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_11",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_11",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_5",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_6",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_7",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_7",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_8",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_8",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_9",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_9",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_10",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_10",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_11",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_11",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "SiMiao_3",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "SiMiao_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "SiMiao_4",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "SiMiao_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "SiMiao_7",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "SiMiao_7",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_5",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_6",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_7",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_7",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_8",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_8",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_9",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_9",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_6",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_10",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_10",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_11",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_11",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_5",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_6",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_7",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_7",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_8",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_8",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_9",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_9",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_5",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_6",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "FangXianTai_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "FangXianTai_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "FangXianTai_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "FangXianTai_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "FangXianTai_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "FangXianTai_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "FangXianTai_6",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "FangXianTai_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JunYiFu_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "JunYiFu_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JunYiFu_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "JunYiFu_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JunYiFu_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "JunYiFu_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JunYiFu_4",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "JunYiFu_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JunYiFu_5",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "JunYiFu_5",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_6",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_7",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_7",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_8",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_8",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_9",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_9",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_5",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_6",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    }
+  ],
+  "pak_sha256": "2290a97a4462f7fd0a6130443a6041733b771c7a3565055095c86f2ce621f361",
+  "game_tested": false
+}

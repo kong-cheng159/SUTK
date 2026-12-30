@@ -1,0 +1,83 @@
+[
+  {
+    "slug": "special-troops",
+    "title": "特殊兵种扩编：五种唯一兵双队",
+    "tables": [
+      "TroopKind"
+    ],
+    "changes": 20,
+    "pak": "E:\\DB\\修改器\\SUTK\\mods\\balance-0.1.0\\special-troops\\pakchunk0-Windows_SUTK_special_troops_P.pak"
+  },
+  {
+    "slug": "office-mild",
+    "title": "官职编制增强：温和档",
+    "tables": [
+      "Official"
+    ],
+    "changes": 298,
+    "pak": "E:\\DB\\修改器\\SUTK\\mods\\balance-0.1.0\\office-mild\\pakchunk0-Windows_SUTK_office_mild_P.pak"
+  },
+  {
+    "slug": "office-strong",
+    "title": "官职编制增强：强力档",
+    "tables": [
+      "Official"
+    ],
+    "changes": 298,
+    "pak": "E:\\DB\\修改器\\SUTK\\mods\\balance-0.1.0\\office-strong\\pakchunk0-Windows_SUTK_office_strong_P.pak"
+  },
+  {
+    "slug": "xiliang-cavalry",
+    "title": "西凉铁骑：突击平衡",
+    "tables": [
+      "TroopKind"
+    ],
+    "changes": 12,
+    "pak": "E:\\DB\\修改器\\SUTK\\mods\\balance-0.1.0\\xiliang-cavalry\\pakchunk0-Windows_SUTK_xiliang_cavalry_P.pak"
+  },
+  {
+    "slug": "fast-building",
+    "title": "内政建设：半时七五折",
+    "tables": [
+      "UnitBase"
+    ],
+    "changes": 266,
+    "pak": "E:\\DB\\修改器\\SUTK\\mods\\balance-0.1.0\\fast-building\\pakchunk0-Windows_SUTK_fast_building_P.pak"
+  },
+  {
+    "slug": "granary",
+    "title": "粮仓扩容：储备上限加成翻倍",
+    "tables": [
+      "ArchitectureBuffEffect",
+      "UnitEffect"
+    ],
+    "changes": 63,
+    "pak": "E:\\DB\\修改器\\SUTK\\mods\\balance-0.1.0\\granary\\pakchunk0-Windows_SUTK_granary_P.pak"
+  },
+  {
+    "slug": "combined-mild",
+    "title": "五项整合：官职温和档",
+    "tables": [
+      "ArchitectureBuffEffect",
+      "Official",
+      "TroopKind",
+      "UnitBase",
+      "UnitEffect"
+    ],
+    "changes": 659,
+    "pak": "E:\\DB\\修改器\\SUTK\\mods\\balance-0.1.0\\combined-mild\\pakchunk0-Windows_SUTK_combined_mild_P.pak"
+  },
+  {
+    "slug": "combined-strong",
+    "title": "五项整合：官职强力档",
+    "tables": [
+      "ArchitectureBuffEffect",
+      "Official",
+      "TroopKind",
+      "UnitBase",
+      "UnitEffect"
+    ],
+    "changes": 659,
+    "pak": "E:\\DB\\修改器\\SUTK\\mods\\balance-0.1.0\\combined-strong\\pakchunk0-Windows_SUTK_combined_strong_P.pak"
+  }
+]

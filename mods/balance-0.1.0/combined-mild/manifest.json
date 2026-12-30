@@ -1,0 +1,4630 @@
+{
+  "name": "五项整合：官职温和档",
+  "version": "0.1.0",
+  "steam_build_id": "26970812",
+  "executable_sha256": "34866f7c54728c763e5ea224cad388fbb446ba811c77f3df6deacf575d485376",
+  "source_tables": {
+    "TroopKind": "f4984ea01e4b450e7af92ecb24af03d81c0374a2b9f09374fa98d955b42162b6",
+    "Official": "8a4d3e76ce20a8e6322ab9fabbb3b76ee16351695c19330681397303ca84c47a",
+    "UnitBase": "ab383e3d39fb5a23db1a23b609b1c8386ed464fd401693e27269e3093259f5b9",
+    "UnitEffect": "36762e652c2919f8492db362f5b12e6a735958b4b701ea6292f52866d2bf0251",
+    "ArchitectureBuffEffect": "475c425f708a85520f41a9f6a870cb4169d2795b9506244a7344ed30b5b5ca27"
+  },
+  "changes": [
+    {
+      "table": "TroopKind",
+      "row": "35",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "36",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "37",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "39",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "40",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "35_1",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "36_1",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "37_1",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "39_1",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "40_1",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "35_2",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "36_2",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "37_2",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "39_2",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "40_2",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "35_3",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "36_3",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "37_3",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "39_3",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "TroopKind",
+      "row": "40_3",
+      "field": "MaxCount",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "table": "Official",
+      "row": "99",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "98",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "97",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "96",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "95",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "94",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "93",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "92",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "91",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "90",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "89",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "88",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "87",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "86",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "85",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "114",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "113",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "112",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "111",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "110",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "109",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "108",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "107",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "106",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "105",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "104",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "103",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "102",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "101",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "100",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "129",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "128",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "127",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "126",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "125",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "124",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "123",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "122",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "121",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "120",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "119",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "118",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "117",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "116",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "115",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "144",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "143",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "142",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "141",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "140",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "139",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "138",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "137",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "136",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "135",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "134",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "133",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "132",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "131",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "130",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "1104",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1103",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1102",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1101",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1100",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1099",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1098",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1097",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1096",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1095",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1094",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1093",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1092",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1091",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1090",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1089",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1088",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1087",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1086",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1085",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1084",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "1083",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "1082",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "1081",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "1119",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "1118",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "1117",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "1116",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "1115",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "1114",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "1113",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "1112",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "1111",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "1110",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "1109",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "1108",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "1107",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "1106",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "1105",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "1134",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "1133",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "1132",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "1131",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "1130",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "1129",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "1128",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "1127",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1126",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1125",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1124",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1123",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1122",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1121",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1120",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "1144",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "1143",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "1142",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "1141",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "1140",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "1139",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "1138",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "1137",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "1136",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "1135",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "2076",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2075",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2074",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2073",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2072",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2071",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2070",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "2069",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "2068",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "2067",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "2066",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "2065",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "2088",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "2087",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "2086",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "2085",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "2084",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "2083",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "2082",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "2081",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "2080",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "2079",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "2078",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "2077",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "2098",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "2097",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "2096",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "2095",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "2094",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "2093",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2092",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2091",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2090",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2089",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "2108",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "2107",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "2106",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "2105",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "2104",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "2103",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "2102",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "2101",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "2100",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "2099",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "3076",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "3075",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "3074",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "3073",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "3072",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "3071",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "3070",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "3069",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "3068",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "3067",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "3066",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "3065",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "3088",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "3087",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "3086",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "3085",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "3084",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "3083",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "3082",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "3081",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "3080",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "3079",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "3078",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "3077",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "3098",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "3097",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "3096",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "3095",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "3094",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "3093",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "3092",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "3091",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "3090",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "3089",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "3106",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "3105",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "3104",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "3103",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "3102",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "3101",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "3100",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "3099",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "4072",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4071",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4070",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4069",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4068",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4067",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4066",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "4065",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "4064",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "4063",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "4062",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "4061",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "4084",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "4083",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "4082",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "4081",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "4080",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "4079",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "4078",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "4077",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "4076",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "4075",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "4074",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "4073",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "4096",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "4095",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "4094",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "4093",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "4092",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "4091",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "4090",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4089",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4088",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4087",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4086",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4085",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "4104",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "4103",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "4102",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "4101",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "4100",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "4099",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "4098",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "4097",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "5072",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5071",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5070",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5069",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5068",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5067",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5066",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "5065",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "5064",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "5063",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "5062",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "5061",
+      "field": "Staffing",
+      "before": 7000,
+      "after": 9000
+    },
+    {
+      "table": "Official",
+      "row": "5084",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "5083",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "5082",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "5081",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "5080",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "5079",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "5078",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "5077",
+      "field": "Staffing",
+      "before": 10000,
+      "after": 12000
+    },
+    {
+      "table": "Official",
+      "row": "5076",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "5075",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "5074",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "5073",
+      "field": "Staffing",
+      "before": 8000,
+      "after": 10000
+    },
+    {
+      "table": "Official",
+      "row": "5096",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "5095",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "5094",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "5093",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "5092",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "5091",
+      "field": "Staffing",
+      "before": 11000,
+      "after": 14000
+    },
+    {
+      "table": "Official",
+      "row": "5090",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5089",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5088",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5087",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5086",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5085",
+      "field": "Staffing",
+      "before": 9000,
+      "after": 11000
+    },
+    {
+      "table": "Official",
+      "row": "5104",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "5103",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "5102",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "5101",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "5100",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "5099",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "5098",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "Official",
+      "row": "5097",
+      "field": "Staffing",
+      "before": 12000,
+      "after": 15000
+    },
+    {
+      "table": "TroopKind",
+      "row": "47",
+      "field": "Attack",
+      "before": 105,
+      "after": 116
+    },
+    {
+      "table": "TroopKind",
+      "row": "47",
+      "field": "Movability",
+      "before": 90.0,
+      "after": 99.0
+    },
+    {
+      "table": "TroopKind",
+      "row": "47",
+      "field": "Price",
+      "before": 0.007499999832361937,
+      "after": 0.008249999955296516
+    },
+    {
+      "table": "TroopKind",
+      "row": "47_1",
+      "field": "Attack",
+      "before": 126,
+      "after": 139
+    },
+    {
+      "table": "TroopKind",
+      "row": "47_1",
+      "field": "Movability",
+      "before": 90.0,
+      "after": 99.0
+    },
+    {
+      "table": "TroopKind",
+      "row": "47_1",
+      "field": "Price",
+      "before": 0.014999999664723873,
+      "after": 0.016499999910593033
+    },
+    {
+      "table": "TroopKind",
+      "row": "47_2",
+      "field": "Attack",
+      "before": 147,
+      "after": 162
+    },
+    {
+      "table": "TroopKind",
+      "row": "47_2",
+      "field": "Movability",
+      "before": 90.0,
+      "after": 99.0
+    },
+    {
+      "table": "TroopKind",
+      "row": "47_2",
+      "field": "Price",
+      "before": 0.029999999329447746,
+      "after": 0.032999999821186066
+    },
+    {
+      "table": "TroopKind",
+      "row": "47_3",
+      "field": "Attack",
+      "before": 168,
+      "after": 185
+    },
+    {
+      "table": "TroopKind",
+      "row": "47_3",
+      "field": "Movability",
+      "before": 90.0,
+      "after": 99.0
+    },
+    {
+      "table": "TroopKind",
+      "row": "47_3",
+      "field": "Price",
+      "before": 0.05999999865889549,
+      "after": 0.06599999964237213
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_1",
+      "field": "BldgCost",
+      "before": 100,
+      "after": 75
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_1",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_2",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_3",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_4",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_5",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_6",
+      "field": "BldgCost",
+      "before": 6000,
+      "after": 4500
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_6",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_7",
+      "field": "BldgCost",
+      "before": 7000,
+      "after": 5250
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_7",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_8",
+      "field": "BldgCost",
+      "before": 8000,
+      "after": 6000
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_8",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_9",
+      "field": "BldgCost",
+      "before": 10000,
+      "after": 7500
+    },
+    {
+      "table": "UnitBase",
+      "row": "City7_9",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City3_1",
+      "field": "BldgCost",
+      "before": 100,
+      "after": 75
+    },
+    {
+      "table": "UnitBase",
+      "row": "City3_1",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City3_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "City3_2",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City3_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "City3_3",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City3_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "City3_4",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City3_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "City3_5",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_1",
+      "field": "BldgCost",
+      "before": 100,
+      "after": 75
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_1",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_2",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_3",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_4",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_5",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_6",
+      "field": "BldgCost",
+      "before": 6000,
+      "after": 4500
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_6",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_7",
+      "field": "BldgCost",
+      "before": 7000,
+      "after": 5250
+    },
+    {
+      "table": "UnitBase",
+      "row": "City5_7",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "Pass_1",
+      "field": "BldgCost",
+      "before": 100,
+      "after": 75
+    },
+    {
+      "table": "UnitBase",
+      "row": "Pass_1",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "Pass_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "Pass_2",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "Pass_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "Pass_3",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "Pass_4",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "Pass_4",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "Port_1",
+      "field": "BldgCost",
+      "before": 100,
+      "after": 75
+    },
+    {
+      "table": "UnitBase",
+      "row": "Port_1",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "Port_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "Port_2",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "Port_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "Port_3",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "Port_4",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "Port_4",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "Port_5",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "Port_5",
+      "field": "CityFactorBuildTime",
+      "before": 120,
+      "after": 60
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_5",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_5",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_6",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_7",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_7",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_8",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_8",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_9",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "JiShi_9",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_5",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_6",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_7",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_7",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_8",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJi_8",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_5",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_6",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_7",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_7",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_8",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_8",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_9",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShangYeShu_9",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_5",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_6",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_7",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_7",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_8",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_8",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_9",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_9",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_10",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_10",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_11",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongZhuang_11",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_5",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_6",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_7",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_7",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_8",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_8",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_9",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_9",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_10",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_10",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_11",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "NongJuKu_11",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "SiMiao_3",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "SiMiao_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "SiMiao_4",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "SiMiao_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "SiMiao_7",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "SiMiao_7",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_5",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_6",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_7",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_7",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_8",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_8",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_9",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ZhouPeng_9",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_6",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_10",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_10",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_11",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "MuBingSuo_11",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_5",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_6",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_7",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_7",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_8",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_8",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_9",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "LangYanSi_9",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_5",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_6",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "ShuGuan_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "FangXianTai_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "FangXianTai_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "FangXianTai_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "FangXianTai_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "FangXianTai_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "FangXianTai_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "FangXianTai_6",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "FangXianTai_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JunYiFu_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "JunYiFu_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JunYiFu_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "JunYiFu_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JunYiFu_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "JunYiFu_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JunYiFu_4",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "JunYiFu_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "JunYiFu_5",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "JunYiFu_5",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_6",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_7",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_7",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_8",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_8",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_9",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "WaiJiaoFu_9",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_1",
+      "field": "BldgCost",
+      "before": 1000,
+      "after": 750
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_1",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_2",
+      "field": "BldgCost",
+      "before": 2000,
+      "after": 1500
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_2",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_3",
+      "field": "BldgCost",
+      "before": 3000,
+      "after": 2250
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_3",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_4",
+      "field": "BldgCost",
+      "before": 4000,
+      "after": 3000
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_4",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_5",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_5",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_6",
+      "field": "BldgCost",
+      "before": 5000,
+      "after": 3750
+    },
+    {
+      "table": "UnitBase",
+      "row": "TianShiFu_6",
+      "field": "CityFactorBuildTime",
+      "before": 60,
+      "after": 30
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City7_1-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City7_2-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City7_3-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City7_4-ReLmtA",
+      "field": "Value",
+      "before": 500,
+      "after": 1000
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City7_5-ReLmtA",
+      "field": "Value",
+      "before": 600,
+      "after": 1200
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City7_6-ReLmtA",
+      "field": "Value",
+      "before": 700,
+      "after": 1400
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City7_7-ReLmtA",
+      "field": "Value",
+      "before": 800,
+      "after": 1600
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City7_8-ReLmtA",
+      "field": "Value",
+      "before": 1000,
+      "after": 2000
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City7_9-ReLmtA",
+      "field": "Value",
+      "before": 1200,
+      "after": 2400
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City3_1-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City3_2-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City3_3-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City3_4-ReLmtA",
+      "field": "Value",
+      "before": 500,
+      "after": 1000
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City3_5-ReLmtA",
+      "field": "Value",
+      "before": 600,
+      "after": 1200
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City5_1-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City5_2-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City5_3-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City5_4-ReLmtA",
+      "field": "Value",
+      "before": 500,
+      "after": 1000
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City5_5-ReLmtA",
+      "field": "Value",
+      "before": 600,
+      "after": 1200
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City5_6-ReLmtA",
+      "field": "Value",
+      "before": 700,
+      "after": 1400
+    },
+    {
+      "table": "UnitEffect",
+      "row": "City5_7-ReLmtA",
+      "field": "Value",
+      "before": 800,
+      "after": 1600
+    },
+    {
+      "table": "UnitEffect",
+      "row": "Pass_1-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "Pass_2-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "Pass_3-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "Pass_4-ReLmtA",
+      "field": "Value",
+      "before": 500,
+      "after": 1000
+    },
+    {
+      "table": "UnitEffect",
+      "row": "Port_1-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "Port_2-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "Port_3-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "Port_4-ReLmtA",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "UnitEffect",
+      "row": "Port_5-ReLmtA",
+      "field": "Value",
+      "before": 500,
+      "after": 1000
+    },
+    {
+      "table": "UnitEffect",
+      "row": "MuBingSuo_8-ReLmtA",
+      "field": "Value",
+      "before": 100,
+      "after": 200
+    },
+    {
+      "table": "UnitEffect",
+      "row": "MuBingSuo_9-ReLmtA",
+      "field": "Value",
+      "before": 200,
+      "after": 400
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtAdd100",
+      "field": "Value",
+      "before": 100,
+      "after": 200
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtAdd200",
+      "field": "Value",
+      "before": 200,
+      "after": 400
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtAdd300",
+      "field": "Value",
+      "before": 300,
+      "after": 600
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtAdd400",
+      "field": "Value",
+      "before": 400,
+      "after": 800
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtAdd500",
+      "field": "Value",
+      "before": 500,
+      "after": 1000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtMulti500",
+      "field": "Value",
+      "before": 500,
+      "after": 1000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtMulti1000",
+      "field": "Value",
+      "before": 1000,
+      "after": 2000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtMulti1500",
+      "field": "Value",
+      "before": 1500,
+      "after": 3000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtMulti2000",
+      "field": "Value",
+      "before": 2000,
+      "after": 4000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtMulti2500",
+      "field": "Value",
+      "before": 2500,
+      "after": 5000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtMulti3000",
+      "field": "Value",
+      "before": 3000,
+      "after": 6000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtMulti3500",
+      "field": "Value",
+      "before": 3500,
+      "after": 7000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtMulti4000",
+      "field": "Value",
+      "before": 4000,
+      "after": 8000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtMulti4500",
+      "field": "Value",
+      "before": 4500,
+      "after": 9000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "ResLmtMulti5000",
+      "field": "Value",
+      "before": 5000,
+      "after": 10000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "AFea16-2",
+      "field": "Value",
+      "before": 10000,
+      "after": 20000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "Fea78",
+      "field": "Value",
+      "before": 500,
+      "after": 1000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "Tal11",
+      "field": "Value",
+      "before": 50,
+      "after": 100
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "Fea96-2",
+      "field": "Value",
+      "before": 1000,
+      "after": 2000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "Fea131-1",
+      "field": "Value",
+      "before": 100,
+      "after": 200
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "Fea174",
+      "field": "Value",
+      "before": 1000,
+      "after": 2000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "Fea207",
+      "field": "Value",
+      "before": 2000,
+      "after": 4000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "MLiubei35-3",
+      "field": "Value",
+      "before": 10000,
+      "after": 20000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "Mcaocao14-2",
+      "field": "Value",
+      "before": 2000,
+      "after": 4000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "MSunjian12",
+      "field": "Value",
+      "before": 3000,
+      "after": 6000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "City5-2",
+      "field": "Value",
+      "before": 1000,
+      "after": 2000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "City10-1",
+      "field": "Value",
+      "before": 1500,
+      "after": 3000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "City13-2",
+      "field": "Value",
+      "before": 1000,
+      "after": 2000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "City28-1",
+      "field": "Value",
+      "before": 2000,
+      "after": 4000
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "csceshi2009",
+      "field": "Value",
+      "before": 10,
+      "after": 20
+    },
+    {
+      "table": "ArchitectureBuffEffect",
+      "row": "csceshi2010",
+      "field": "Value",
+      "before": 1000,
+      "after": 2000
+    }
+  ],
+  "pak_sha256": "c6214861ffb3ba0b2232e28a5c03e126c2bf9532303949f391cfeb17d7d1e746",
+  "game_tested": false
+}
