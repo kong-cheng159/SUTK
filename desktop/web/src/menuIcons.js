@@ -16,6 +16,10 @@ import {
   ReaderOutline,
   SettingsOutline,
   BuildOutline,
+  LayersOutline,
+  CloudUploadOutline,
+  GitCompareOutline,
+  GameControllerOutline,
 } from '@vicons/ionicons5'
 
 const ICON_BY_KEY = {
@@ -36,6 +40,12 @@ const ICON_BY_KEY = {
   guide: BookOutline,
   log: ReaderOutline,
   mods: BuildOutline,
+  modsRoot: LayersOutline,
+  modsOverview: LayersOutline,
+  modsProfiles: CloudUploadOutline,
+  modsConflicts: GitCompareOutline,
+  modsGame: GameControllerOutline,
+  modsBackups: ReaderOutline,
   settings: SettingsOutline,
 }
 

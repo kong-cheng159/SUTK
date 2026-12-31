@@ -14,3 +14,11 @@ history/
 
 # 附属项目内嵌 Python（体积大，与根目录 python/ 相同策略时可整包分发）
 contrib/hxfs-save-editor/python/
+
+# 桌面版打包生成物（安装器、便携目录和 Rust 编译缓存）
+desktop-app/releases/
+desktop-app/dist/
+desktop-app/src-tauri/target/
+
+# 本地 API 运行时端口记录
+desktop/port.txt

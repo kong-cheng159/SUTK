@@ -1,0 +1,26 @@
+[
+  {
+    "slug": "comprehensive-enhancement",
+    "title": "综合增强：单包整合版",
+    "tables": [
+      "AIConfig",
+      "ArchitectureBuffEffect",
+      "Official",
+      "PersonageBase",
+      "TroopKind",
+      "UnitBase",
+      "UnitEffect"
+    ],
+    "changes": 1802,
+    "pak": "E:\\DB\\修改器\\SUTK\\mods\\comprehensive-0.1.0\\comprehensive-enhancement\\pakchunk0-Windows_SUTK_comprehensive_enhancement_P.pak",
+    "included": [
+      "特殊兵种扩编",
+      "官职编制增强（强力档）",
+      "西凉骑兵平衡",
+      "内政建设加速",
+      "粮仓扩容",
+      "武将寿命延长",
+      "AI 进攻倾向调整"
+    ]
+  }
+]

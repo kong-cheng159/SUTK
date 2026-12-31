@@ -38,7 +38,18 @@ export const MENU = [
       { label: '存档检查', key: 'check' },
       { label: '内存修改', key: 'memory' },
       { label: '操作记录', key: 'log' },
-      { label: 'Mod 管理', key: 'mods' },
+    ],
+  },
+  {
+    label: 'Mod 管理',
+    key: 'modsRoot',
+    children: [
+      { label: 'Mod 总览', key: 'modsOverview' },
+      { label: 'Mod 库', key: 'mods' },
+      { label: '启用配置', key: 'modsProfiles' },
+      { label: '冲突检查', key: 'modsConflicts' },
+      { label: '游戏安装', key: 'modsGame' },
+      { label: '备份恢复', key: 'modsBackups' },
     ],
   },
   { label: '说明', key: 'guide' },
@@ -50,4 +61,5 @@ export const MENU_PARENT_DEFAULT = {
   generalsRoot: 'generals',
   teamsRoot: 'teamPresets',
   toolsRoot: 'check',
+  modsRoot: 'modsOverview',
 }

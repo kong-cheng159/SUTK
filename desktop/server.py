@@ -1450,10 +1450,40 @@ def api_mods_import(body):
     return {}
 
 
+def api_mods_scan_import(body):
+    return _mod_library().scan_import(body.get('folder'), body.get('version'))
+
+
 def api_mods_toggle(body):
     if M.game_running():
         raise ValueError('请完全退出游戏后再启用或停用 Mod')
     return _mod_library().toggle(body)
+
+def api_mods_profiles(body):
+    library = _mod_library()
+    if body.get('_method') == 'save':
+        return library.save_profile(body)
+    return dict(profiles=library.profiles())
+
+def api_mods_batch_preview(body):
+    return _mod_library().batch_preview(body)
+
+def api_mods_batch_apply(body):
+    if M.game_running():
+        raise ValueError('请完全退出游戏后再批量启用 Mod')
+    return _mod_library().batch_apply(body)
+
+def api_mods_conflict_resolve(body):
+    if M.game_running():
+        raise ValueError('请完全退出游戏后再处理 Mod 冲突')
+    return _mod_library().resolve_conflict(body)
+
+def api_mods_backups(body):
+    if body.get('_method') == 'restore':
+        if M.game_running():
+            raise ValueError('请完全退出游戏后再恢复 Mod')
+        return _mod_library().restore_backup(body)
+    return dict(backups=_mod_library().backups())
 
 
 def api_city_support(body, preview_only=False):
@@ -1486,7 +1516,10 @@ def api_city_support(body, preview_only=False):
 
 
 def api_general_dispatch(body):
-    path, _sav, data = _open_save(body.get('name'))
+    if body.get('commit') is True and M.game_running():
+        raise ValueError('请完全退出游戏后再写入武将调任')
+    path, sav, data = _open_save(body.get('name'))
+    revision = _save_revision(path)
     fid = M._player_fid(data)
     if fid is None:
         raise ValueError('找不到玩家势力')
@@ -1513,7 +1546,21 @@ def api_general_dispatch(body):
         if row:
             reason = row['reason'] or ('已在目标城市' if M._arch_matches_city(row['cityKey'], target) else '')
         rows.append({**(row or dict(pid=pid, name=pid, city='未知')), 'reason': reason, 'canMove': not reason})
-    return dict(name=os.path.basename(path), target=city['name'], rows=rows)
+    summary = dict(name=os.path.basename(path), target=city['name'], city_key=target,
+                   revision=revision, rows=rows)
+    if body.get('commit') is not True:
+        return summary
+    if body.get('preview') != summary:
+        return dict(stale=True, preview=summary)
+    if _save_revision(path) != revision:
+        raise ValueError('存档已变化，请重新预览')
+    updated = M.apply_player_dispatch(data, fid, target, [row['pid'] for row in rows if row['canMove']])
+    if updated:
+        M._write_save_json(path, sav, data)
+    return {**summary, 'updated': updated, 'lines': [
+        '「%s」实际调任 %d 名武将' % (summary['name'], len(updated)),
+        *['  %s：%s → %s' % (row['name'], row['before'], row['after']) for row in updated],
+    ]}
 
 
 def _prepare_teams_refill(body):
@@ -2109,9 +2156,16 @@ ROUTES = {
     '/api/cities/support': ('POST', api_city_support),
     '/api/generals/dispatch': ('GET', api_general_dispatch),
     '/api/generals/dispatch/preview': ('POST', api_general_dispatch),
+    '/api/generals/dispatch/apply': ('POST', api_general_dispatch),
     '/api/mods': ('GET', api_mods),
     '/api/mods/import': ('POST', api_mods_import),
+    '/api/mods/scan-import': ('POST', api_mods_scan_import),
     '/api/mods/toggle': ('POST', api_mods_toggle),
+    '/api/mods/profiles': ('POST', api_mods_profiles),
+    '/api/mods/batch/preview': ('POST', api_mods_batch_preview),
+    '/api/mods/batch/apply': ('POST', api_mods_batch_apply),
+    '/api/mods/conflicts/resolve': ('POST', api_mods_conflict_resolve),
+    '/api/mods/backups': ('POST', api_mods_backups),
     '/api/teams/deploy': ('POST', api_teams_deploy),
     '/api/health': ('GET', lambda b: api_health(b.get('name'))),
     '/api/repair': ('POST', api_repair),

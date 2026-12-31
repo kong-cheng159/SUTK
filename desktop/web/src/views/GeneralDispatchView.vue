@@ -15,6 +15,7 @@ const idleOnly = ref(true)
 const loading = ref(false)
 const review = ref(null)
 const showReview = ref(false)
+const previewPayload = ref(null)
 
 watch(() => store.current, async (name) => {
   people.value = []
@@ -65,11 +66,34 @@ async function preview() {
     const result = await api('/api/generals/dispatch/preview', { name, city_key: city.value, pids: checked.value })
     if (store.current !== name) return
     review.value = result
+    previewPayload.value = { name, city_key: city.value, pids: checked.value }
     showReview.value = true
   } catch (e) {
     if (store.current === name) message.error(e.message)
   } finally {
     if (store.current === name) loading.value = false
+  }
+}
+
+async function applyDispatch() {
+  if (!review.value || !previewPayload.value || loading.value) return
+  loading.value = true
+  try {
+    const result = await api('/api/generals/dispatch/apply', { ...previewPayload.value, preview: review.value, commit: true })
+    if (result.stale) {
+      message.warning('存档已变化，请重新预览')
+      return
+    }
+    showReview.value = false
+    message.success(`已写入 ${result.updated?.length || 0} 名武将的调任结果`)
+    const data = await api(`/api/generals/dispatch?name=${encodeURIComponent(store.current)}`)
+    people.value = data.generals
+    cities.value = data.cities.map(({ key, name: label }) => ({ value: key, label }))
+    checked.value = []
+  } catch (e) {
+    message.error(e.message)
+  } finally {
+    loading.value = false
   }
 }
 </script>
@@ -97,6 +121,10 @@ async function preview() {
             </tr></tbody>
           </n-table>
         </div>
+        <n-space justify="end">
+          <n-button @click="showReview = false">取消</n-button>
+          <n-button type="primary" :loading="loading" :disabled="!review?.rows?.some((row) => row.canMove)" @click="applyDispatch">确认写入</n-button>
+        </n-space>
       </n-space>
     </n-modal>
   </section>

@@ -202,6 +202,14 @@ html, body, #app {
   min-width: 0;
 }
 
+/* Every module owns the full content lane; only inner documents may choose a readable max width. */
+.app-content > .main-spin .n-spin-content > * {
+  width: 100%;
+  max-width: none;
+  align-self: stretch;
+  box-sizing: border-box;
+}
+
 .main-spin .n-spin-mask {
   background-color: rgba(255, 255, 255, 0.65);
 }

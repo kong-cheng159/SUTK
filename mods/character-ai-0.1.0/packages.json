@@ -1,0 +1,20 @@
+[
+  {
+    "slug": "character-lifespan",
+    "title": "武将寿命延长：死亡年份后移十年",
+    "tables": [
+      "PersonageBase"
+    ],
+    "changes": 1140,
+    "pak": "E:\\DB\\修改器\\SUTK\\mods\\character-ai-0.1.0\\character-lifespan\\pakchunk0-Windows_SUTK_character_lifespan_P.pak"
+  },
+  {
+    "slug": "ai-offense-tendency",
+    "title": "AI攻防倾向：降低静态防守权重",
+    "tables": [
+      "AIConfig"
+    ],
+    "changes": 3,
+    "pak": "E:\\DB\\修改器\\SUTK\\mods\\character-ai-0.1.0\\ai-offense-tendency\\pakchunk0-Windows_SUTK_ai_offense_tendency_P.pak"
+  }
+]

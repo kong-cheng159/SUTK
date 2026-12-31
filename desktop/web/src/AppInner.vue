@@ -49,8 +49,14 @@ import CheckView from './views/CheckView.vue'
 import MemoryView from './views/MemoryView.vue'
 import GuideView from './views/GuideView.vue'
 import ModsView from './views/ModsView.vue'
+import ModsOverviewView from './views/ModsOverviewView.vue'
+import ModsProfilesView from './views/ModsProfilesView.vue'
+import ModsConflictsView from './views/ModsConflictsView.vue'
+import ModsGameView from './views/ModsGameView.vue'
+import ModsBackupsView from './views/ModsBackupsView.vue'
 import SettingsView from './views/SettingsView.vue'
 import LogView from './views/LogView.vue'
+import './styles/mod-workspace.css'
 
 const page = ref('saves')
 const citiesRef = ref(null)
@@ -88,8 +94,9 @@ const pageLabels = Object.fromEntries(MENU.flatMap((item) =>
   (item.children || [item]).map(({ key, label }) => [key, label]),
 ))
 const pageTitle = computed(() => pageLabels[page.value] || '存档')
+const isModWorkspace = computed(() => page.value.startsWith('mods'))
 /** 编队二级菜单默认展开 */
-const menuExpandedKeys = ref(['generalsRoot', 'teamsRoot'])
+const menuExpandedKeys = ref(['generalsRoot', 'teamsRoot', 'modsRoot'])
 
 function confirm(content, fn) {
   dialog.warning({
@@ -277,7 +284,7 @@ function diploRowPayload(row) {
               <n-button size="tiny" quaternary type="primary" style="margin-top:6px" @click="startup">重试连接</n-button>
             </template>
           </n-alert>
-            <main class="app-content" aria-labelledby="page-title">
+            <main class="app-content" :class="{ 'is-mod-workspace': isModWorkspace }" aria-labelledby="page-title">
               <h1 id="page-title" class="page-title">{{ pageTitle }}</h1>
               <n-spin
                 class="main-spin"
@@ -639,7 +646,12 @@ function diploRowPayload(row) {
                 </MemoryView>
 
                 <GuideView v-else-if="page === 'guide'" />
+                <ModsOverviewView v-else-if="page === 'modsOverview'" />
                 <ModsView v-else-if="page === 'mods'" />
+                <ModsProfilesView v-else-if="page === 'modsProfiles'" />
+                <ModsConflictsView v-else-if="page === 'modsConflicts'" />
+                <ModsGameView v-else-if="page === 'modsGame'" />
+                <ModsBackupsView v-else-if="page === 'modsBackups'" />
 
                 <LogView v-else-if="page === 'log'" />
 

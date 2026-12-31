@@ -32,7 +32,14 @@ export async function api(path, body) {
   } finally {
     clearTimeout(timer)
   }
-  const data = await res.json()
+  const raw = await res.text()
+  let data
+  try {
+    data = JSON.parse(raw)
+  } catch {
+    const preview = raw.replace(/\s+/g, ' ').slice(0, 120)
+    throw new Error(`后端返回了非 JSON 响应（HTTP ${res.status}）。请重启后端服务。${preview ? ` ${preview}` : ''}`)
+  }
   if (data.lines) appendLog(data.lines)
   if (!data.ok) {
     let msg = data.error || '操作失败'

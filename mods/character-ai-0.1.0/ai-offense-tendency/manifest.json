@@ -1,0 +1,34 @@
+{
+  "name": "AI攻防倾向：降低静态防守权重",
+  "version": "0.1.0",
+  "steam_build_id": "26970812",
+  "executable_sha256": "34866f7c54728c763e5ea224cad388fbb446ba811c77f3df6deacf575d485376",
+  "source_tables": {
+    "AIConfig": "3677d60629cf282c94abcdb7a34184917988fa8b7b41d610c0cf5df4f10e41c2"
+  },
+  "changes": [
+    {
+      "table": "AIConfig",
+      "row": "1",
+      "field": "DefenseUnitRatio",
+      "before": 0.20000000298023224,
+      "after": 0.17000000178813934
+    },
+    {
+      "table": "AIConfig",
+      "row": "1",
+      "field": "InvasionDefenseBoost",
+      "before": 1.2000000476837158,
+      "after": 1.0800000429153442
+    },
+    {
+      "table": "AIConfig",
+      "row": "1",
+      "field": "CityMilitaryPowerRatio",
+      "before": 1.0,
+      "after": 0.8999999761581421
+    }
+  ],
+  "pak_sha256": "a3565d05b90895c89160d83cbed96b9a94d9300a0d15bc5e2daa5ecbacc13aa3",
+  "game_tested": false
+}

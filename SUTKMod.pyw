@@ -3042,6 +3042,27 @@ def player_dispatch_rows(d, fid):
     return rows
 
 
+def apply_player_dispatch(d, fid, target, pids):
+    """Write only rows that passed the same idle/assignment checks used by preview."""
+    rows = player_dispatch_rows(d, fid)
+    wanted = {str(pid) for pid in pids}
+    updated = []
+    for row in rows:
+        if row['pid'] not in wanted or row['reason']:
+            continue
+        if _arch_matches_city(row['cityKey'], target):
+            continue
+        person = d['personages'].get(row['pid'])
+        info = person.get('info') if isinstance(person, dict) else None
+        if not isinstance(info, dict):
+            continue
+        before = info.get('architecture')
+        info['architecture'] = target
+        updated.append(dict(pid=row['pid'], name=row['name'], before=before, after=target,
+                            city=row['city']))
+    return updated
+
+
 def print_cities(d, title=''):
     """打印编号城市表，返回 key 列表"""
     rows = city_rows(d)

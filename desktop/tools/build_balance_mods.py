@@ -26,9 +26,19 @@ class Builder:
 
     def table(self, name):
         if name not in self.tables:
-            path = 'ProjectA/Content/DataTable/Generate/Common/DT_' + name
-            package = invoke(['get', str(self.pak), path + '.uasset'], self.env)
-            payload = invoke(['get', str(self.pak), path + '.uexp'], self.env)
+            candidates = [
+                'ProjectA/Content/DataTable/Generate/Common/DT_' + name,
+                'ProjectA/Content/DataTable/Generate/Scene/Scene_1/DT_' + name,
+            ]
+            for path in candidates:
+                try:
+                    package = invoke(['get', str(self.pak), path + '.uasset'], self.env)
+                    payload = invoke(['get', str(self.pak), path + '.uexp'], self.env)
+                    break
+                except ValueError:
+                    package = payload = None
+            if package is None or payload is None:
+                raise ValueError('DataTable not found: ' + name)
             fields = self.schema.fields('PA' + name + 'Row')
             parsed = Table(payload, names_from_package(package), fields)
             self.tables[name] = (path, package, parsed, fields)
